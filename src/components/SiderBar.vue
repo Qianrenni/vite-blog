@@ -1,13 +1,25 @@
 <template>
-  <div class="container sider-bar bg-card scroll-container">
+  <QScrollContainer
+    scroll-y
+    ref="siderBarContainer"
+    @scroll="(item) => (lastScrolly = item.y)"
+    class="container sider-bar bg-card scroll-container"
+  >
     <QTree :data="trees" @node-click="handleNodeClick" />
-  </div>
+  </QScrollContainer>
 </template>
 <script lang="ts" setup>
 import type { TreeNodeData } from "qyani-components";
-import { QTree } from "qyani-components";
+import { QScrollContainer, QTree } from "qyani-components";
 import categories from "../../public/assets/categories.json";
-import { onBeforeMount, ref, watch } from "vue";
+import {
+  nextTick,
+  onBeforeMount,
+  onMounted,
+  ref,
+  useTemplateRef,
+  watch,
+} from "vue";
 import router from "@/router";
 interface Section {
   id: string;
@@ -15,6 +27,8 @@ interface Section {
   children?: Section[];
 }
 const trees = ref<TreeNodeData[]>([]);
+const lastScrolly = ref(0);
+const siderBarContainer = useTemplateRef("siderBarContainer");
 const transformSections = (
   sections: Section[],
   dir: string,
@@ -75,6 +89,15 @@ onBeforeMount(async () => {
     sessionStorage.setItem("trees", JSON.stringify(newNodes));
   });
 });
+onMounted(() => {
+  nextTick(() => {
+    const container = siderBarContainer.value;
+    const lastY = sessionStorage.getItem("lastScrolly");
+    if (container != null && lastY != null) {
+      container.scrollTo({ top: parseInt(lastY) });
+    }
+  });
+});
 watch(
   () => trees.value,
   (trees) => {
@@ -82,6 +105,12 @@ watch(
   },
   {
     deep: true,
+  },
+);
+watch(
+  () => lastScrolly.value,
+  (newY) => {
+    sessionStorage.setItem("lastScrolly", newY.toString());
   },
 );
 </script>

@@ -4,19 +4,21 @@
       :content="markdownContent"
       :show-copy="false"
       class="scroll-container"
-      style="height: calc(100vh - 5rem)"
+      style="height: calc(100vh - 2.5rem)"
+      ref="container"
     >
     </QMarkdownRender>
   </div>
 </template>
 <script setup lang="ts">
-import { ref, onBeforeMount, watch } from "vue";
+import { ref, onBeforeMount, watch, useTemplateRef, nextTick } from "vue";
 import { useRoute } from "vue-router";
 import { QMarkdownRender } from "qyani-components";
 defineOptions({
   name: "CourseDetail",
 });
 const route = useRoute();
+const refContainer = useTemplateRef("container");
 const markdownContent = ref("");
 const loadMarkdownContent = async (filePath: string) => {
   try {
@@ -45,6 +47,16 @@ watch(
   () => route.query.file_path,
   (filePath) => {
     loadMarkdownContent(filePath as string);
+  },
+);
+watch(
+  () => markdownContent.value,
+  () => {
+    nextTick(() => {
+      refContainer.value?.scrollTo({
+        top: 0,
+      });
+    });
   },
 );
 </script>
