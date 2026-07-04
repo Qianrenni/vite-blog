@@ -12,8 +12,8 @@ importers:
         specifier: ^0.13.0
         version: 0.13.0
       qyani-components:
-        specifier: ^1.5.9
-        version: 1.5.9
+        specifier: ^1.6.1
+        version: 1.6.1
       vue:
         specifier: ^3.5.17
         version: 3.5.18(typescript@5.8.3)
@@ -489,8 +489,8 @@ packages:
     resolution: {integrity: sha512-3Ybi1tAuwAP9s0r1UQ2J4n5Y0G05bJkpUIO0/bI9MhwmD70S5aTWbXGBwxHrelT+XM1k6dM0pk+SwNkpTRN7Pg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  qyani-components@1.5.9:
-    resolution: {integrity: sha512-/LVv+h9xwhgq4PJnfRn3Ghay+nXM3frkkAFluCF2kCx3DMNjwqcWNaK16wRpP+WkArD5VCvf1L6ZdqebvNYWeg==}
+  qyani-components@1.6.1:
+    resolution: {integrity: sha512-fzMxEISx6UYBKL7Su9gOg6kAn6FomP2bPVRLBhYESxV29QjwfvOtyDP+CayXyAOFgW4s0aYvl+47bQncUjFdWQ==}
 
   rollup@4.45.1:
     resolution: {integrity: sha512-4iya7Jb76fVpQyLoiVpzUrsjQ12r3dM7fIVz+4NwoYvZOShknRmiv+iu9CClZml5ZLGb0XMcYLutK6w9tgxHDw==}
@@ -920,7 +920,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  qyani-components@1.5.9: {}
+  qyani-components@1.6.1: {}
 
   rollup@4.45.1:
     dependencies:

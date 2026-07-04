@@ -18,15 +18,21 @@ defineOptions({
 });
 const route = useRoute();
 const markdownContent = ref("");
-const cache: { [key: string]: string } = {};
 const loadMarkdownContent = async (filePath: string) => {
   try {
+    let cachedContent = sessionStorage.getItem(filePath);
+    if (cachedContent) {
+      console.log("Using cached content");
+      markdownContent.value = cachedContent;
+      return;
+    }
     const response = await fetch(`/assets/md/${filePath}`);
     if (!response.ok) {
       throw new Error("Network response was not ok");
     }
-    cache[filePath] = await response.text();
-    markdownContent.value = cache[filePath];
+    const content = await response.text();
+    markdownContent.value = content;
+    sessionStorage.setItem(filePath, content);
   } catch (err) {
     console.log(err);
     markdownContent.value = `<h2>无法加载 ${filePath}</h2>`;
