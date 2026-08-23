@@ -12,8 +12,8 @@ importers:
         specifier: ^0.13.0
         version: 0.13.0
       qyani-components:
-        specifier: ^1.6.1
-        version: 1.6.1
+        specifier: latest
+        version: 1.6.5
       vue:
         specifier: ^3.5.17
         version: 3.5.18(typescript@5.8.3)
@@ -220,6 +220,9 @@ packages:
 
   '@jridgewell/sourcemap-codec@1.5.4':
     resolution: {integrity: sha512-VT2+G1VQs/9oz078bLrYbecdZKs912zQlkelYpuf+SXF+QvZDYJlbx/LSx+meSAwdDFnF8FVXW92AVjjkVmgFw==}
+
+  '@qianrenni/core@1.0.0':
+    resolution: {integrity: sha512-4r3qLmRITaIVGY3sgbnQsmMsmU8zY41ukwZ5hC3AsumrdSZuPNZghVtAoU/bw77CIlr4zbv5A4yZ7Xacb5g8iQ==}
 
   '@rolldown/pluginutils@1.0.0-beta.19':
     resolution: {integrity: sha512-3FL3mnMbPu0muGOCaKAhhFEYmqv9eTfPSJRJmANrCwtgK8VuxpsZDGK+m0LYAGoyO8+0j5uRe4PeyPDK1yA/hA==}
@@ -489,8 +492,8 @@ packages:
     resolution: {integrity: sha512-3Ybi1tAuwAP9s0r1UQ2J4n5Y0G05bJkpUIO0/bI9MhwmD70S5aTWbXGBwxHrelT+XM1k6dM0pk+SwNkpTRN7Pg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  qyani-components@1.6.1:
-    resolution: {integrity: sha512-fzMxEISx6UYBKL7Su9gOg6kAn6FomP2bPVRLBhYESxV29QjwfvOtyDP+CayXyAOFgW4s0aYvl+47bQncUjFdWQ==}
+  qyani-components@1.6.5:
+    resolution: {integrity: sha512-DJNpS8LV/xWKixrpbivbt93bRvI1CWWhC1h6axcvNT59wBb2Nq9jj7Akx+24NylcxkzTvbPhdqEa0GqmhSk6UA==}
 
   rollup@4.45.1:
     resolution: {integrity: sha512-4iya7Jb76fVpQyLoiVpzUrsjQ12r3dM7fIVz+4NwoYvZOShknRmiv+iu9CClZml5ZLGb0XMcYLutK6w9tgxHDw==}
@@ -674,6 +677,8 @@ snapshots:
     optional: true
 
   '@jridgewell/sourcemap-codec@1.5.4': {}
+
+  '@qianrenni/core@1.0.0': {}
 
   '@rolldown/pluginutils@1.0.0-beta.19': {}
 
@@ -920,7 +925,9 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  qyani-components@1.6.1: {}
+  qyani-components@1.6.5:
+    dependencies:
+      '@qianrenni/core': 1.0.0
 
   rollup@4.45.1:
     dependencies:
