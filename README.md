@@ -1,6 +1,6 @@
 # myblog
 
-星阑小筑·学习札记，基于 [VitePress](https://vitepress.dev/) 的静态博客。
+星阑小筑·学习札记，基于 Vue 3 + Vite 的个人博客。
 
 ## 本地开发
 
@@ -18,22 +18,23 @@ pnpm build
 pnpm preview
 ```
 
-构建产物位于 `docs/.vitepress/dist`。
+构建产物位于 `dist/`。
 
 ## 内容目录
 
-- `docs/notes/`：课程笔记，按「分类 / 课程」组织
-- `docs/articles/`：技术文章
-- `docs/index.md`：首页
-- `docs/.vitepress/config.mts`：站点配置
-- `docs/.vitepress/sidebar.json`：侧边栏配置
+- `src/`：Vue 应用源码
+- `public/assets/md/`：课程笔记
+- `public/assets/articles/`：技术文章
+- `public/assets/categories.json`：课程分类
 
-## 旧版 Vite 应用
+## VitePress 版本（legacy）
 
-旧版应用仍保留在 `src/` 下，可回退使用：
+VitePress 迁移版本保留在 `docs/` 下，可通过以下命令启动：
 
 ```bash
-pnpm dev:legacy
-pnpm build:legacy
-pnpm preview:legacy
+pnpm legacy:dev
+pnpm legacy:build
+pnpm legacy:preview
 ```
+
+构建产物位于 `docs/.vitepress/dist`。
