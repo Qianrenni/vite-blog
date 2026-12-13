@@ -1,0 +1,4781 @@
+{
+  "/notes/programming/c/": [
+    {
+      "text": "C语言",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/c/"
+        },
+        {
+          "text": "一、C 语言基础知识",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. C 语言简介",
+              "link": "/notes/programming/c/002-1 C 语言简介"
+            },
+            {
+              "text": "2. 基本语法",
+              "link": "/notes/programming/c/003-2 基本语法"
+            }
+          ]
+        },
+        {
+          "text": "二、控制结构",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 条件语句",
+              "link": "/notes/programming/c/005-1 条件语句"
+            },
+            {
+              "text": "2. 循环语句",
+              "link": "/notes/programming/c/006-2 循环语句"
+            },
+            {
+              "text": "3. 跳转语句",
+              "link": "/notes/programming/c/007-3 跳转语句"
+            }
+          ]
+        },
+        {
+          "text": "三、数组与字符串",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 数组",
+              "link": "/notes/programming/c/009-1 数组"
+            },
+            {
+              "text": "2. 字符串",
+              "link": "/notes/programming/c/010-2 字符串"
+            }
+          ]
+        },
+        {
+          "text": "四、函数",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 函数的基本概念",
+              "link": "/notes/programming/c/012-1 函数的基本概念"
+            },
+            {
+              "text": "2. 函数的分类",
+              "link": "/notes/programming/c/013-2 函数的分类"
+            },
+            {
+              "text": "3. 递归函数",
+              "link": "/notes/programming/c/014-3 递归函数"
+            },
+            {
+              "text": "4. 库函数",
+              "link": "/notes/programming/c/015-4 库函数"
+            }
+          ]
+        },
+        {
+          "text": "五、指针",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 指针的基本概念",
+              "link": "/notes/programming/c/017-1 指针的基本概念"
+            },
+            {
+              "text": "2. 指针的运算",
+              "link": "/notes/programming/c/018-2 指针的运算"
+            },
+            {
+              "text": "3. 指针与数组",
+              "link": "/notes/programming/c/019-3 指针与数组"
+            },
+            {
+              "text": "4. 指针与字符串",
+              "link": "/notes/programming/c/020-4 指针与字符串"
+            },
+            {
+              "text": "5. 指针与函数",
+              "link": "/notes/programming/c/021-5 指针与函数"
+            },
+            {
+              "text": "6. 动态内存分配",
+              "link": "/notes/programming/c/022-6 动态内存分配"
+            }
+          ]
+        },
+        {
+          "text": "六、结构体与联合体",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 结构体",
+              "link": "/notes/programming/c/024-1 结构体"
+            },
+            {
+              "text": "2. 联合体",
+              "link": "/notes/programming/c/025-2 联合体"
+            },
+            {
+              "text": "3. 枚举类型",
+              "link": "/notes/programming/c/026-3 枚举类型"
+            },
+            {
+              "text": "4. 位域",
+              "link": "/notes/programming/c/027-4 位域"
+            }
+          ]
+        },
+        {
+          "text": "七、文件操作",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 文件的基本概念",
+              "link": "/notes/programming/c/029-1 文件的基本概念"
+            },
+            {
+              "text": "2. 文件的读写操作",
+              "link": "/notes/programming/c/030-2 文件的读写操作"
+            },
+            {
+              "text": "3. 文件定位",
+              "link": "/notes/programming/c/031-3 文件定位"
+            }
+          ]
+        },
+        {
+          "text": "八、预处理指令",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 宏定义",
+              "link": "/notes/programming/c/033-1 宏定义"
+            },
+            {
+              "text": "2. 条件编译",
+              "link": "/notes/programming/c/034-2 条件编译"
+            },
+            {
+              "text": "3. 文件包含",
+              "link": "/notes/programming/c/035-3 文件包含"
+            }
+          ]
+        },
+        {
+          "text": "九、内存管理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 内存布局",
+              "link": "/notes/programming/c/037-1 内存布局"
+            },
+            {
+              "text": "2. 内存泄漏与预防",
+              "link": "/notes/programming/c/038-2 内存泄漏与预防"
+            }
+          ]
+        },
+        {
+          "text": "十、数据结构",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 链表（Linked List）",
+              "link": "/notes/programming/c/040-1 链表Linked List"
+            },
+            {
+              "text": "2. 栈（Stack）",
+              "link": "/notes/programming/c/041-2 栈Stack"
+            },
+            {
+              "text": "3. 队列（Queue）",
+              "link": "/notes/programming/c/042-3 队列Queue"
+            },
+            {
+              "text": "4. 树（Tree）",
+              "link": "/notes/programming/c/043-4 树Tree"
+            }
+          ]
+        },
+        {
+          "text": "十二、线程与并发",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 线程的基本概念",
+              "link": "/notes/programming/c/045-1 线程的基本概念"
+            },
+            {
+              "text": "2. 使用 POSIX 线程（pthread）",
+              "link": "/notes/programming/c/046-2 使用 POSIX 线程pthread"
+            },
+            {
+              "text": "3. 使用 Windows API",
+              "link": "/notes/programming/c/047-3 使用 Windows API"
+            },
+            {
+              "text": "4. 线程同步",
+              "link": "/notes/programming/c/048-4 线程同步"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/c/049-总结"
+            }
+          ]
+        },
+        {
+          "text": "十三、错误处理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 错误检测与调试技巧",
+              "link": "/notes/programming/c/051-1 错误检测与调试技巧"
+            },
+            {
+              "text": "2. errno 的使用",
+              "link": "/notes/programming/c/052-2 errno 的使用"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/c/053-总结"
+            }
+          ]
+        },
+        {
+          "text": "十、综合练习与项目实践",
+          "link": "/notes/programming/c/054-十综合练习与项目实践"
+        },
+        {
+          "text": "十一、常见面试题与注意事项",
+          "link": "/notes/programming/c/055-十一常见面试题与注意事项"
+        }
+      ]
+    }
+  ],
+  "/notes/programming/c-plus/": [
+    {
+      "text": "C++",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/c-plus/"
+        },
+        {
+          "text": "一、C++ 基础",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "C++ 概述",
+              "link": "/notes/programming/c-plus/002-C 概述"
+            },
+            {
+              "text": "基本语法",
+              "link": "/notes/programming/c-plus/003-基本语法"
+            }
+          ]
+        },
+        {
+          "text": "二、函数",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 函数基础",
+              "link": "/notes/programming/c-plus/005-1 函数基础"
+            },
+            {
+              "text": "2. 函数重载",
+              "link": "/notes/programming/c-plus/006-2 函数重载"
+            },
+            {
+              "text": "3. 默认参数与内联函数",
+              "link": "/notes/programming/c-plus/007-3 默认参数与内联函数"
+            },
+            {
+              "text": "4. 递归函数",
+              "link": "/notes/programming/c-plus/008-4 递归函数"
+            }
+          ]
+        },
+        {
+          "text": "三、指针与内存管理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 指针基础",
+              "link": "/notes/programming/c-plus/010-1 指针基础"
+            },
+            {
+              "text": "2. 动态内存分配",
+              "link": "/notes/programming/c-plus/011-2 动态内存分配"
+            },
+            {
+              "text": "3. 引用",
+              "link": "/notes/programming/c-plus/012-3 引用"
+            },
+            {
+              "text": "4. 智能指针",
+              "link": "/notes/programming/c-plus/013-4 智能指针"
+            }
+          ]
+        },
+        {
+          "text": "四、面向对象编程（OOP）",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 类与对象",
+              "link": "/notes/programming/c-plus/015-1 类与对象"
+            },
+            {
+              "text": "2. 构造函数与析构函数",
+              "link": "/notes/programming/c-plus/016-2 构造函数与析构函数"
+            },
+            {
+              "text": "3. 继承",
+              "link": "/notes/programming/c-plus/017-3 继承"
+            },
+            {
+              "text": "4. 多态",
+              "link": "/notes/programming/c-plus/018-4 多态"
+            },
+            {
+              "text": "5. 其他 OOP 特性",
+              "link": "/notes/programming/c-plus/019-5 其他 OOP 特性"
+            }
+          ]
+        },
+        {
+          "text": "五、模板与泛型编程",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "函数模板",
+              "link": "/notes/programming/c-plus/021-函数模板"
+            },
+            {
+              "text": "类模板",
+              "link": "/notes/programming/c-plus/022-类模板"
+            },
+            {
+              "text": "STL（标准模板库）",
+              "link": "/notes/programming/c-plus/023-STL标准模板库"
+            }
+          ]
+        },
+        {
+          "text": "六、异常处理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 异常机制",
+              "link": "/notes/programming/c-plus/025-1 异常机制"
+            },
+            {
+              "text": "2. 异常安全",
+              "link": "/notes/programming/c-plus/026-2 异常安全"
+            }
+          ]
+        },
+        {
+          "text": "七、高级特性",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. Lambda 表达式",
+              "link": "/notes/programming/c-plus/028-1 Lambda 表达式"
+            },
+            {
+              "text": "2. 多线程与并发",
+              "link": "/notes/programming/c-plus/029-2 多线程与并发"
+            },
+            {
+              "text": "3. 移动语义与右值引用",
+              "link": "/notes/programming/c-plus/030-3 移动语义与右值引用"
+            },
+            {
+              "text": "4. 类型推导与自动类型",
+              "link": "/notes/programming/c-plus/031-4 类型推导与自动类型"
+            },
+            {
+              "text": "5. 现代 C++ 特性",
+              "link": "/notes/programming/c-plus/032-5 现代 C 特性"
+            }
+          ]
+        },
+        {
+          "text": "八、实践与项目",
+          "link": "/notes/programming/c-plus/033-八实践与项目"
+        },
+        {
+          "text": "九、补充知识",
+          "link": "/notes/programming/c-plus/034-九补充知识"
+        },
+        {
+          "text": "十、C++算法应用",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "🧰 1、常用 STL 容器 &amp; 函数速查表",
+              "link": "/notes/programming/c-plus/036-1常用 STL 容器  函数速查表"
+            },
+            {
+              "text": "📌 2、常见数据结构写法对比（Python vs C++）",
+              "link": "/notes/programming/c-plus/037-2常见数据结构写法对比Python vs C"
+            },
+            {
+              "text": "🧱 3、C++ 刷题常用模板 &amp; 技巧",
+              "link": "/notes/programming/c-plus/038-3C 刷题常用模板  技巧"
+            },
+            {
+              "text": "🎁 4、C++ 刷题高频技巧汇总",
+              "link": "/notes/programming/c-plus/039-四C 刷题高频技巧汇总"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/java/": [
+    {
+      "text": "Java",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/java/"
+        },
+        {
+          "text": "一、Java 基础知识",
+          "link": "/notes/programming/java/001-一Java 基础知识"
+        },
+        {
+          "text": "二、面向对象编程（OOP）",
+          "link": "/notes/programming/java/002-二面向对象编程OOP"
+        },
+        {
+          "text": "三、异常处理",
+          "link": "/notes/programming/java/003-三异常处理"
+        },
+        {
+          "text": "四、集合框架",
+          "link": "/notes/programming/java/004-四集合框架"
+        },
+        {
+          "text": "五、I/O 流",
+          "link": "/notes/programming/java/005-五IO 流"
+        },
+        {
+          "text": "六、多线程与并发",
+          "link": "/notes/programming/java/006-六多线程与并发"
+        },
+        {
+          "text": "七、Java 新特性",
+          "link": "/notes/programming/java/007-七Java 新特性"
+        },
+        {
+          "text": "八、数据库与网络编程",
+          "link": "/notes/programming/java/008-八数据库与网络编程"
+        },
+        {
+          "text": "九、Java 反射",
+          "link": "/notes/programming/java/009-九Java 反射"
+        },
+        {
+          "text": "十、Java 动态代理 （Dynamic Proxy）详解",
+          "link": "/notes/programming/java/010-十Java 动态代理 Dynamic Proxy详解"
+        },
+        {
+          "text": "十一、Java 数据安全",
+          "link": "/notes/programming/java/011-十一Java 数据安全"
+        },
+        {
+          "text": "十二、Java 性能优化",
+          "link": "/notes/programming/java/012-十二Java 性能优化"
+        },
+        {
+          "text": "十三、综合实战",
+          "link": "/notes/programming/java/013-十三综合实战"
+        },
+        {
+          "text": "其他内容",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1 Java 简介",
+              "link": "/notes/programming/java/002-1 Java 简介"
+            },
+            {
+              "text": "1 类与对象",
+              "link": "/notes/programming/java/004-1 类与对象"
+            },
+            {
+              "text": "2 封装",
+              "link": "/notes/programming/java/005-2 封装"
+            },
+            {
+              "text": "3 继承",
+              "link": "/notes/programming/java/006-3 继承"
+            },
+            {
+              "text": "4 多态",
+              "link": "/notes/programming/java/007-4 多态"
+            },
+            {
+              "text": "5 抽象类与接口",
+              "link": "/notes/programming/java/008-5 抽象类与接口"
+            },
+            {
+              "text": "6 内部类",
+              "link": "/notes/programming/java/009-6 内部类"
+            },
+            {
+              "text": "7 枚举",
+              "link": "/notes/programming/java/010-7 枚举"
+            },
+            {
+              "text": "1 异常体系",
+              "link": "/notes/programming/java/012-1 异常体系"
+            },
+            {
+              "text": "2 异常处理机制",
+              "link": "/notes/programming/java/013-2 异常处理机制"
+            },
+            {
+              "text": "3 异常的最佳实践",
+              "link": "/notes/programming/java/014-3 异常的最佳实践"
+            },
+            {
+              "text": "1 集合概述",
+              "link": "/notes/programming/java/016-1 集合概述"
+            },
+            {
+              "text": "2 List",
+              "link": "/notes/programming/java/017-2 List"
+            },
+            {
+              "text": "3 Set",
+              "link": "/notes/programming/java/018-3 Set"
+            },
+            {
+              "text": "4 Map",
+              "link": "/notes/programming/java/019-4 Map"
+            },
+            {
+              "text": "5 工具类",
+              "link": "/notes/programming/java/020-5 工具类"
+            },
+            {
+              "text": "6 泛型",
+              "link": "/notes/programming/java/021-6 泛型"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/java/022-总结"
+            },
+            {
+              "text": "1 文件操作",
+              "link": "/notes/programming/java/024-1 文件操作"
+            },
+            {
+              "text": "2 字节流与字符流",
+              "link": "/notes/programming/java/025-2 字节流与字符流"
+            },
+            {
+              "text": "3 序列化与反序列化",
+              "link": "/notes/programming/java/026-3 序列化与反序列化"
+            },
+            {
+              "text": "4 NIONew IO",
+              "link": "/notes/programming/java/027-4 NIONew IO"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/java/028-总结"
+            },
+            {
+              "text": "1 线程基础",
+              "link": "/notes/programming/java/030-1 线程基础"
+            },
+            {
+              "text": "2 线程同步",
+              "link": "/notes/programming/java/031-2 线程同步"
+            },
+            {
+              "text": "3 高级并发工具",
+              "link": "/notes/programming/java/032-3 高级并发工具"
+            },
+            {
+              "text": "4 线程间通信",
+              "link": "/notes/programming/java/033-4 线程间通信"
+            },
+            {
+              "text": "一Java 8 及以后的新特性",
+              "link": "/notes/programming/java/035-一Java 8 及以后的新特性"
+            },
+            {
+              "text": "二Java 9-17 的新特性",
+              "link": "/notes/programming/java/036-二Java 9-17 的新特性"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/java/037-总结"
+            },
+            {
+              "text": "1 JDBC",
+              "link": "/notes/programming/java/039-1 JDBC"
+            },
+            {
+              "text": "2网络编程",
+              "link": "/notes/programming/java/040-2网络编程"
+            },
+            {
+              "text": "1 反射的基本概念",
+              "link": "/notes/programming/java/042-1 反射的基本概念"
+            },
+            {
+              "text": "2 获取 Class 对象",
+              "link": "/notes/programming/java/043-2 获取 Class 对象"
+            },
+            {
+              "text": "3 创建对象",
+              "link": "/notes/programming/java/044-3 创建对象"
+            },
+            {
+              "text": "4 访问字段",
+              "link": "/notes/programming/java/045-4 访问字段"
+            },
+            {
+              "text": "5 调用方法",
+              "link": "/notes/programming/java/046-5 调用方法"
+            },
+            {
+              "text": "6 处理注解",
+              "link": "/notes/programming/java/047-6 处理注解"
+            },
+            {
+              "text": "7 动态代理",
+              "link": "/notes/programming/java/048-7 动态代理"
+            },
+            {
+              "text": "8 反射的优缺点",
+              "link": "/notes/programming/java/049-8 反射的优缺点"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/java/050-总结"
+            },
+            {
+              "text": "1 数据加密",
+              "link": "/notes/programming/java/052-1 数据加密"
+            },
+            {
+              "text": "1什么是动态代理",
+              "link": "/notes/programming/java/052-1什么是动态代理"
+            },
+            {
+              "text": "2 数据完整性",
+              "link": "/notes/programming/java/053-2 数据完整性"
+            },
+            {
+              "text": "2核心 API 和类",
+              "link": "/notes/programming/java/053-2核心 API 和类"
+            },
+            {
+              "text": "3 数据存储安全",
+              "link": "/notes/programming/java/054-3 数据存储安全"
+            },
+            {
+              "text": "3动态代理的使用步骤",
+              "link": "/notes/programming/java/054-3动态代理的使用步骤"
+            },
+            {
+              "text": "4 数据传输安全",
+              "link": "/notes/programming/java/055-4 数据传输安全"
+            },
+            {
+              "text": "4输出结果",
+              "link": "/notes/programming/java/055-4输出结果"
+            },
+            {
+              "text": "5 安全编码实践",
+              "link": "/notes/programming/java/056-5 安全编码实践"
+            },
+            {
+              "text": "5与静态代理的区别",
+              "link": "/notes/programming/java/056-5与静态代理的区别"
+            },
+            {
+              "text": "6应用场景",
+              "link": "/notes/programming/java/057-6应用场景"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/java/057-总结"
+            },
+            {
+              "text": "7Spring 中的 AOP 与动态代理的关系",
+              "link": "/notes/programming/java/058-7Spring 中的 AOP 与动态代理的关系"
+            },
+            {
+              "text": "1 代码层面优化",
+              "link": "/notes/programming/java/059-1 代码层面优化"
+            },
+            {
+              "text": "8动态代理的局限性",
+              "link": "/notes/programming/java/059-8动态代理的局限性"
+            },
+            {
+              "text": "2 JVM 调优",
+              "link": "/notes/programming/java/060-2 JVM 调优"
+            },
+            {
+              "text": "9完整代码汇总",
+              "link": "/notes/programming/java/060-9完整代码汇总"
+            },
+            {
+              "text": "3 性能监控工具",
+              "link": "/notes/programming/java/061-3 性能监控工具"
+            },
+            {
+              "text": "10总结",
+              "link": "/notes/programming/java/061-10总结"
+            },
+            {
+              "text": "十一综合实战",
+              "link": "/notes/programming/java/062-十一综合实战"
+            },
+            {
+              "text": "1 数据加密",
+              "link": "/notes/programming/java/063-1 数据加密"
+            },
+            {
+              "text": "2 数据完整性",
+              "link": "/notes/programming/java/064-2 数据完整性"
+            },
+            {
+              "text": "3 数据存储安全",
+              "link": "/notes/programming/java/065-3 数据存储安全"
+            },
+            {
+              "text": "4 数据传输安全",
+              "link": "/notes/programming/java/066-4 数据传输安全"
+            },
+            {
+              "text": "5 安全编码实践",
+              "link": "/notes/programming/java/067-5 安全编码实践"
+            },
+            {
+              "text": "总结",
+              "link": "/notes/programming/java/068-总结"
+            },
+            {
+              "text": "1 代码层面优化",
+              "link": "/notes/programming/java/070-1 代码层面优化"
+            },
+            {
+              "text": "2 JVM 调优",
+              "link": "/notes/programming/java/071-2 JVM 调优"
+            },
+            {
+              "text": "3 性能监控工具",
+              "link": "/notes/programming/java/072-3 性能监控工具"
+            },
+            {
+              "text": "十三综合实战",
+              "link": "/notes/programming/java/073-十三综合实战"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/javascript/": [
+    {
+      "text": "JavaScript",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/javascript/"
+        },
+        {
+          "text": "一、JavaScript 基础理论",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1.1 JavaScript 语言概述",
+              "link": "/notes/programming/javascript/002-11 JavaScript 语言概述"
+            },
+            {
+              "text": "1.2 JavaScript 发展历史",
+              "link": "/notes/programming/javascript/003-12 JavaScript 发展历史"
+            }
+          ]
+        },
+        {
+          "text": "二、JavaScript 核心语法",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "2.1 变量声明和作用域",
+              "link": "/notes/programming/javascript/005-21 变量声明和作用域"
+            },
+            {
+              "text": "2.2 数据类型系统",
+              "link": "/notes/programming/javascript/006-22 数据类型系统"
+            },
+            {
+              "text": "2.3 运算符体系",
+              "link": "/notes/programming/javascript/007-23 运算符体系"
+            }
+          ]
+        },
+        {
+          "text": "三、程序控制结构",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "3.1 条件控制语句",
+              "link": "/notes/programming/javascript/009-31 条件控制语句"
+            },
+            {
+              "text": "3.2 循环控制语句",
+              "link": "/notes/programming/javascript/010-32 循环控制语句"
+            }
+          ]
+        },
+        {
+          "text": "四、函数编程概念",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "4.1 函数定义和调用",
+              "link": "/notes/programming/javascript/012-41 函数定义和调用"
+            },
+            {
+              "text": "4.2 函数参数处理",
+              "link": "/notes/programming/javascript/013-42 函数参数处理"
+            },
+            {
+              "text": "4.3 作用域和闭包",
+              "link": "/notes/programming/javascript/014-43 作用域和闭包"
+            }
+          ]
+        },
+        {
+          "text": "五、面向对象编程",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "5.1 对象创建方式",
+              "link": "/notes/programming/javascript/016-51 对象创建方式"
+            },
+            {
+              "text": "5.2 原型和原型链",
+              "link": "/notes/programming/javascript/017-52 原型和原型链"
+            },
+            {
+              "text": "5.3 继承机制",
+              "link": "/notes/programming/javascript/018-53 继承机制"
+            }
+          ]
+        },
+        {
+          "text": "六、数组和字符串处理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "6.1 数组操作方法",
+              "link": "/notes/programming/javascript/020-61 数组操作方法"
+            },
+            {
+              "text": "6.2 字符串处理技术",
+              "link": "/notes/programming/javascript/021-62 字符串处理技术"
+            }
+          ]
+        },
+        {
+          "text": "七、正则表达式",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "7.1 正则表达式基础",
+              "link": "/notes/programming/javascript/023-71 正则表达式基础"
+            },
+            {
+              "text": "7.2 正则表达式应用",
+              "link": "/notes/programming/javascript/024-72 正则表达式应用"
+            }
+          ]
+        },
+        {
+          "text": "八、异步编程模型",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "8.1 异步编程基础",
+              "link": "/notes/programming/javascript/026-81 异步编程基础"
+            },
+            {
+              "text": "8.2 Promise 编程",
+              "link": "/notes/programming/javascript/027-82 Promise 编程"
+            },
+            {
+              "text": "8.3 现代异步语法",
+              "link": "/notes/programming/javascript/028-83 现代异步语法"
+            }
+          ]
+        },
+        {
+          "text": "九、Web API 操作",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "9.1 DOM 操作技术",
+              "link": "/notes/programming/javascript/030-91 DOM 操作技术"
+            },
+            {
+              "text": "9.2 BOM 对象操作",
+              "link": "/notes/programming/javascript/031-92 BOM 对象操作"
+            },
+            {
+              "text": "9.3 事件处理系统",
+              "link": "/notes/programming/javascript/032-93 事件处理系统"
+            }
+          ]
+        },
+        {
+          "text": "十、ES6+ 新特性详解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "10.1 现代语法特性",
+              "link": "/notes/programming/javascript/034-101 现代语法特性"
+            },
+            {
+              "text": "10.2 模块化系统",
+              "link": "/notes/programming/javascript/035-102 模块化系统"
+            },
+            {
+              "text": "10.3 新数据结构",
+              "link": "/notes/programming/javascript/036-103 新数据结构"
+            }
+          ]
+        },
+        {
+          "text": "十一、JavaScript 错误处理机制详解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "11.1 错误类型识别",
+              "link": "/notes/programming/javascript/038-111 错误类型识别"
+            },
+            {
+              "text": "11.2 异常处理策略",
+              "link": "/notes/programming/javascript/039-112 异常处理策略"
+            },
+            {
+              "text": "总结：错误处理最佳实践",
+              "link": "/notes/programming/javascript/040-总结错误处理最佳实践"
+            },
+            {
+              "text": "附：常见错误处理模式",
+              "link": "/notes/programming/javascript/041-附常见错误处理模式"
+            }
+          ]
+        },
+        {
+          "text": "十二、JavaScript 性能优化技术详解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "12.1 内存管理优化",
+              "link": "/notes/programming/javascript/043-121 内存管理优化"
+            },
+            {
+              "text": "12.2 代码性能优化",
+              "link": "/notes/programming/javascript/044-122 代码性能优化"
+            },
+            {
+              "text": "总结：性能优化 checklist",
+              "link": "/notes/programming/javascript/045-总结性能优化 checklist"
+            },
+            {
+              "text": "附：性能测试工具推荐",
+              "link": "/notes/programming/javascript/046-附性能测试工具推荐"
+            }
+          ]
+        },
+        {
+          "text": "十三、JavaScript 调试与测试详解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "13.1 调试技术",
+              "link": "/notes/programming/javascript/048-131 调试技术"
+            },
+            {
+              "text": "13.2 测试策略",
+              "link": "/notes/programming/javascript/049-132 测试策略"
+            },
+            {
+              "text": "总结：调试与测试最佳实践",
+              "link": "/notes/programming/javascript/050-总结调试与测试最佳实践"
+            },
+            {
+              "text": "附：完整测试金字塔",
+              "link": "/notes/programming/javascript/051-附完整测试金字塔"
+            },
+            {
+              "text": "工具链推荐",
+              "link": "/notes/programming/javascript/052-工具链推荐"
+            }
+          ]
+        },
+        {
+          "text": "十四、JavaScript 安全防护措施详解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "14.1 常见安全威胁",
+              "link": "/notes/programming/javascript/054-141 常见安全威胁"
+            },
+            {
+              "text": "14.2 安全编码实践",
+              "link": "/notes/programming/javascript/055-142 安全编码实践"
+            },
+            {
+              "text": "总结：JavaScript 安全防护 checklist",
+              "link": "/notes/programming/javascript/056-总结JavaScript 安全防护 checklist"
+            },
+            {
+              "text": "附：安全开发原则（Secure by Design）",
+              "link": "/notes/programming/javascript/057-附安全开发原则Secure by Design"
+            }
+          ]
+        },
+        {
+          "text": "十五、Node.js 基础知识",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "15.1 Node.js 概述",
+              "link": "/notes/programming/javascript/059-151 Nodejs 概述"
+            },
+            {
+              "text": "15.2 Node.js 核心模块",
+              "link": "/notes/programming/javascript/060-152 Nodejs 核心模块"
+            },
+            {
+              "text": "15.3 模块系统",
+              "link": "/notes/programming/javascript/061-153 模块系统"
+            }
+          ]
+        },
+        {
+          "text": "十六、Node.js 进阶特性",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "16.1 异步编程",
+              "link": "/notes/programming/javascript/063-161 异步编程"
+            },
+            {
+              "text": "16.2 进程管理",
+              "link": "/notes/programming/javascript/064-162 进程管理"
+            },
+            {
+              "text": "16.3 网络编程",
+              "link": "/notes/programming/javascript/065-163 网络编程"
+            }
+          ]
+        },
+        {
+          "text": "十七、Node.js 生态系统",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "17.1 包管理工具",
+              "link": "/notes/programming/javascript/067-171 包管理工具"
+            },
+            {
+              "text": "17.2 构建工具",
+              "link": "/notes/programming/javascript/068-172 构建工具"
+            },
+            {
+              "text": "17.3 测试框架",
+              "link": "/notes/programming/javascript/069-173 测试框架"
+            }
+          ]
+        },
+        {
+          "text": "十八、Node.js 应用开发",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "18.1 Web 框架",
+              "link": "/notes/programming/javascript/071-181 Web 框架"
+            },
+            {
+              "text": "18.2 数据库集成",
+              "link": "/notes/programming/javascript/072-182 数据库集成"
+            },
+            {
+              "text": "18.3 实时应用",
+              "link": "/notes/programming/javascript/073-183 实时应用"
+            }
+          ]
+        },
+        {
+          "text": "十九、部署和运维",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "19.1 应用部署",
+              "link": "/notes/programming/javascript/075-191 应用部署"
+            },
+            {
+              "text": "19.2 性能监控",
+              "link": "/notes/programming/javascript/076-192 性能监控"
+            },
+            {
+              "text": "19.3 安全防护",
+              "link": "/notes/programming/javascript/077-193 安全防护"
+            }
+          ]
+        },
+        {
+          "text": "二十、现代开发实践",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "20.1 开发工具链",
+              "link": "/notes/programming/javascript/079-201 开发工具链"
+            },
+            {
+              "text": "20.2 项目架构",
+              "link": "/notes/programming/javascript/080-202 项目架构"
+            },
+            {
+              "text": "20.3 最佳实践",
+              "link": "/notes/programming/javascript/081-203 最佳实践"
+            },
+            {
+              "text": "项目结构",
+              "link": "/notes/programming/javascript/082-项目结构"
+            },
+            {
+              "text": "API 文档",
+              "link": "/notes/programming/javascript/083-API 文档"
+            },
+            {
+              "text": "部署指南",
+              "link": "/notes/programming/javascript/084-部署指南"
+            },
+            {
+              "text": "测试",
+              "link": "/notes/programming/javascript/085-测试"
+            },
+            {
+              "text": "贡献指南",
+              "link": "/notes/programming/javascript/086-贡献指南"
+            },
+            {
+              "text": "许可证",
+              "link": "/notes/programming/javascript/087-许可证"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/python/": [
+    {
+      "text": "Python",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/python/"
+        },
+        {
+          "text": "基础语法与核心概念",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "数据类型与数据结构",
+              "link": "/notes/programming/python/002-数据类型与数据结构"
+            },
+            {
+              "text": "控制流",
+              "link": "/notes/programming/python/003-控制流"
+            },
+            {
+              "text": "函数",
+              "link": "/notes/programming/python/004-函数"
+            },
+            {
+              "text": "异常处理",
+              "link": "/notes/programming/python/005-异常处理"
+            },
+            {
+              "text": "文件读写",
+              "link": "/notes/programming/python/006-文件读写"
+            }
+          ]
+        },
+        {
+          "text": "进阶特性",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "面向对象编程（OOP）",
+              "link": "/notes/programming/python/008-面向对象编程OOP"
+            },
+            {
+              "text": "描述符",
+              "link": "/notes/programming/python/009-描述符"
+            },
+            {
+              "text": "模块与包",
+              "link": "/notes/programming/python/010-模块与包"
+            },
+            {
+              "text": "迭代器与生成器",
+              "link": "/notes/programming/python/011-迭代器与生成器"
+            },
+            {
+              "text": "装饰器",
+              "link": "/notes/programming/python/012-装饰器"
+            },
+            {
+              "text": "上下文管理器",
+              "link": "/notes/programming/python/013-上下文管理器"
+            }
+          ]
+        },
+        {
+          "text": "高级特性与工具",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "线程并发与同步",
+              "link": "/notes/programming/python/015-线程并发与同步"
+            },
+            {
+              "text": "asyncio 模块",
+              "link": "/notes/programming/python/016-asyncio 模块"
+            },
+            {
+              "text": "网络编程",
+              "link": "/notes/programming/python/017-网络编程"
+            },
+            {
+              "text": "加密与解密",
+              "link": "/notes/programming/python/018-加密与解密"
+            },
+            {
+              "text": "数据处理与分析",
+              "link": "/notes/programming/python/019-数据处理与分析"
+            },
+            {
+              "text": "测试与调试",
+              "link": "/notes/programming/python/020-测试与调试"
+            },
+            {
+              "text": "性能优化",
+              "link": "/notes/programming/python/021-性能优化"
+            }
+          ]
+        },
+        {
+          "text": "项目经验与实战能力",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 常见场景",
+              "link": "/notes/programming/python/023-1 常见场景"
+            },
+            {
+              "text": "2. 项目展示",
+              "link": "/notes/programming/python/024-2 项目展示"
+            }
+          ]
+        },
+        {
+          "text": "其他内容",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1 并发与异步编程",
+              "link": "/notes/programming/python/015-1 并发与异步编程"
+            },
+            {
+              "text": "1 多线程的基本概念",
+              "link": "/notes/programming/python/016-1 多线程的基本概念"
+            },
+            {
+              "text": "2 threading 模块的核心内容",
+              "link": "/notes/programming/python/017-2 threading 模块的核心内容"
+            },
+            {
+              "text": "3 多线程的适用场景",
+              "link": "/notes/programming/python/018-3 多线程的适用场景"
+            },
+            {
+              "text": "4 注意事项",
+              "link": "/notes/programming/python/019-4 注意事项"
+            },
+            {
+              "text": "asyncio 模块",
+              "link": "/notes/programming/python/020-asyncio 模块"
+            },
+            {
+              "text": "网络编程",
+              "link": "/notes/programming/python/021-网络编程"
+            },
+            {
+              "text": "加密与解密",
+              "link": "/notes/programming/python/022-加密与解密"
+            },
+            {
+              "text": "数据处理与分析",
+              "link": "/notes/programming/python/023-数据处理与分析"
+            },
+            {
+              "text": "测试与调试",
+              "link": "/notes/programming/python/024-测试与调试"
+            },
+            {
+              "text": "性能优化",
+              "link": "/notes/programming/python/025-性能优化"
+            },
+            {
+              "text": "1 常见场景",
+              "link": "/notes/programming/python/027-1 常见场景"
+            },
+            {
+              "text": "2 项目展示",
+              "link": "/notes/programming/python/028-2 项目展示"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/algorithm/": [
+    {
+      "text": "数据结构与算法分析",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/algorithm/"
+        },
+        {
+          "text": "一、算法基础理论",
+          "link": "/notes/programming/algorithm/001-一算法基础理论"
+        },
+        {
+          "text": "二、数据结构",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 线性结构",
+              "link": "/notes/programming/algorithm/003-1 线性结构"
+            },
+            {
+              "text": "2. 非线性数据结构",
+              "link": "/notes/programming/algorithm/004-2 非线性数据结构"
+            },
+            {
+              "text": "3. 高级数据结构",
+              "link": "/notes/programming/algorithm/005-3 高级数据结构"
+            },
+            {
+              "text": "4.数据结构对应算法",
+              "link": "/notes/programming/algorithm/006-4数据结构对应算法"
+            }
+          ]
+        },
+        {
+          "text": "三、算法设计范式",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1.排序算法",
+              "link": "/notes/programming/algorithm/008-1排序算法"
+            },
+            {
+              "text": "2. 分治法（Divide &amp; Conquer）",
+              "link": "/notes/programming/algorithm/009-2 分治法Divide  Conquer"
+            },
+            {
+              "text": "2. 动态规划（DP）",
+              "link": "/notes/programming/algorithm/010-2 动态规划DP"
+            },
+            {
+              "text": "3. 贪心算法",
+              "link": "/notes/programming/algorithm/011-3 贪心算法"
+            },
+            {
+              "text": "4. 回溯法",
+              "link": "/notes/programming/algorithm/012-4 回溯法"
+            },
+            {
+              "text": "5. 二分搜索",
+              "link": "/notes/programming/algorithm/013-5 二分搜索"
+            },
+            {
+              "text": "6. 滑动窗口",
+              "link": "/notes/programming/algorithm/014-6 滑动窗口"
+            },
+            {
+              "text": "7.分支限界",
+              "link": "/notes/programming/algorithm/015-7分支限界"
+            },
+            {
+              "text": "前缀和",
+              "link": "/notes/programming/algorithm/016-前缀和"
+            },
+            {
+              "text": "差分",
+              "link": "/notes/programming/algorithm/017-差分"
+            }
+          ]
+        },
+        {
+          "text": "四、高级专题",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 数论算法",
+              "link": "/notes/programming/algorithm/019-1 数论算法"
+            },
+            {
+              "text": "2. 字符串算法",
+              "link": "/notes/programming/algorithm/020-2 字符串算法"
+            },
+            {
+              "text": "2. 计算几何",
+              "link": "/notes/programming/algorithm/021-2 计算几何"
+            },
+            {
+              "text": "3. 网络流算法",
+              "link": "/notes/programming/algorithm/022-3 网络流算法"
+            },
+            {
+              "text": "4. NP完全理论",
+              "link": "/notes/programming/algorithm/023-4 NP完全理论"
+            },
+            {
+              "text": "5.位运算",
+              "link": "/notes/programming/algorithm/024-5位运算"
+            },
+            {
+              "text": "实际应用场景",
+              "link": "/notes/programming/algorithm/025-实际应用场景"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/typescript/": [
+    {
+      "text": "TypeScript",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/typescript/"
+        },
+        {
+          "text": "1. 基础概念",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "TypeScript 简介",
+              "link": "/notes/programming/typescript/002-TypeScript 简介"
+            },
+            {
+              "text": "与 JavaScript 的关系",
+              "link": "/notes/programming/typescript/003-与 JavaScript 的关系"
+            },
+            {
+              "text": "环境搭建与配置",
+              "link": "/notes/programming/typescript/004-环境搭建与配置"
+            },
+            {
+              "text": "编译流程",
+              "link": "/notes/programming/typescript/005-编译流程"
+            }
+          ]
+        },
+        {
+          "text": "2. 基本类型系统",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "原始类型（Primitive Types）",
+              "link": "/notes/programming/typescript/007-原始类型Primitive Types"
+            },
+            {
+              "text": "特殊类型（Special Types）",
+              "link": "/notes/programming/typescript/008-特殊类型Special Types"
+            },
+            {
+              "text": "数组类型（Array Types）",
+              "link": "/notes/programming/typescript/009-数组类型Array Types"
+            },
+            {
+              "text": "元组类型（Tuple Types）",
+              "link": "/notes/programming/typescript/010-元组类型Tuple Types"
+            },
+            {
+              "text": "枚举类型（Enum Types）",
+              "link": "/notes/programming/typescript/011-枚举类型Enum Types"
+            },
+            {
+              "text": "类型推断（Type Inference）",
+              "link": "/notes/programming/typescript/012-类型推断Type Inference"
+            }
+          ]
+        },
+        {
+          "text": "3. 函数类型",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "函数声明与表达式",
+              "link": "/notes/programming/typescript/014-函数声明与表达式"
+            },
+            {
+              "text": "参数类型注解",
+              "link": "/notes/programming/typescript/015-参数类型注解"
+            },
+            {
+              "text": "返回值类型",
+              "link": "/notes/programming/typescript/016-返回值类型"
+            },
+            {
+              "text": "可选参数与默认参数",
+              "link": "/notes/programming/typescript/017-可选参数与默认参数"
+            },
+            {
+              "text": "剩余参数",
+              "link": "/notes/programming/typescript/018-剩余参数"
+            },
+            {
+              "text": "函数重载",
+              "link": "/notes/programming/typescript/019-函数重载"
+            },
+            {
+              "text": "箭头函数",
+              "link": "/notes/programming/typescript/020-箭头函数"
+            },
+            {
+              "text": "this 类型",
+              "link": "/notes/programming/typescript/021-this 类型"
+            }
+          ]
+        },
+        {
+          "text": "4. 对象类型",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "接口定义",
+              "link": "/notes/programming/typescript/023-接口定义"
+            },
+            {
+              "text": "可选属性",
+              "link": "/notes/programming/typescript/024-可选属性"
+            },
+            {
+              "text": "只读属性",
+              "link": "/notes/programming/typescript/025-只读属性"
+            },
+            {
+              "text": "索引签名",
+              "link": "/notes/programming/typescript/026-索引签名"
+            },
+            {
+              "text": "扩展接口",
+              "link": "/notes/programming/typescript/027-扩展接口"
+            },
+            {
+              "text": "混合类型",
+              "link": "/notes/programming/typescript/028-混合类型"
+            },
+            {
+              "text": "接口继承",
+              "link": "/notes/programming/typescript/029-接口继承"
+            },
+            {
+              "text": "类类型接口",
+              "link": "/notes/programming/typescript/030-类类型接口"
+            },
+            {
+              "text": "函数类型接口",
+              "link": "/notes/programming/typescript/031-函数类型接口"
+            }
+          ]
+        },
+        {
+          "text": "5. 类型别名",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "基本类型别名",
+              "link": "/notes/programming/typescript/033-基本类型别名"
+            },
+            {
+              "text": "联合类型",
+              "link": "/notes/programming/typescript/034-联合类型"
+            },
+            {
+              "text": "交叉类型",
+              "link": "/notes/programming/typescript/035-交叉类型"
+            },
+            {
+              "text": "字面量类型",
+              "link": "/notes/programming/typescript/036-字面量类型"
+            },
+            {
+              "text": "类型别名与接口的区别",
+              "link": "/notes/programming/typescript/037-类型别名与接口的区别"
+            }
+          ]
+        },
+        {
+          "text": "6. 类和面向对象",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "类的基本语法",
+              "link": "/notes/programming/typescript/039-类的基本语法"
+            },
+            {
+              "text": "构造函数",
+              "link": "/notes/programming/typescript/040-构造函数"
+            },
+            {
+              "text": "继承与多态",
+              "link": "/notes/programming/typescript/041-继承与多态"
+            },
+            {
+              "text": "访问修饰符（public, private, protected）",
+              "link": "/notes/programming/typescript/042-访问修饰符public private protected"
+            },
+            {
+              "text": "只读修饰符",
+              "link": "/notes/programming/typescript/043-只读修饰符"
+            },
+            {
+              "text": "静态属性和方法",
+              "link": "/notes/programming/typescript/044-静态属性和方法"
+            },
+            {
+              "text": "抽象类",
+              "link": "/notes/programming/typescript/045-抽象类"
+            },
+            {
+              "text": "存取器（Getters and Setters）",
+              "link": "/notes/programming/typescript/046-存取器Getters and Setters"
+            },
+            {
+              "text": "类表达式",
+              "link": "/notes/programming/typescript/047-类表达式"
+            }
+          ]
+        },
+        {
+          "text": "7. 泛型",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "泛型函数",
+              "link": "/notes/programming/typescript/049-泛型函数"
+            },
+            {
+              "text": "泛型接口",
+              "link": "/notes/programming/typescript/050-泛型接口"
+            },
+            {
+              "text": "泛型类",
+              "link": "/notes/programming/typescript/051-泛型类"
+            },
+            {
+              "text": "泛型约束",
+              "link": "/notes/programming/typescript/052-泛型约束"
+            },
+            {
+              "text": "泛型参数默认值",
+              "link": "/notes/programming/typescript/053-泛型参数默认值"
+            },
+            {
+              "text": "条件类型与泛型",
+              "link": "/notes/programming/typescript/054-条件类型与泛型"
+            },
+            {
+              "text": "映射类型与泛型",
+              "link": "/notes/programming/typescript/055-映射类型与泛型"
+            }
+          ]
+        },
+        {
+          "text": "8. 高级类型",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "联合类型",
+              "link": "/notes/programming/typescript/057-联合类型"
+            },
+            {
+              "text": "交叉类型",
+              "link": "/notes/programming/typescript/058-交叉类型"
+            },
+            {
+              "text": "类型保护",
+              "link": "/notes/programming/typescript/059-类型保护"
+            },
+            {
+              "text": "类型谓词",
+              "link": "/notes/programming/typescript/060-类型谓词"
+            },
+            {
+              "text": "类型断言",
+              "link": "/notes/programming/typescript/061-类型断言"
+            },
+            {
+              "text": "类型守卫",
+              "link": "/notes/programming/typescript/062-类型守卫"
+            },
+            {
+              "text": "辨别联合类型",
+              "link": "/notes/programming/typescript/063-辨别联合类型"
+            },
+            {
+              "text": "索引类型",
+              "link": "/notes/programming/typescript/064-索引类型"
+            },
+            {
+              "text": "映射类型",
+              "link": "/notes/programming/typescript/065-映射类型"
+            },
+            {
+              "text": "条件类型",
+              "link": "/notes/programming/typescript/066-条件类型"
+            },
+            {
+              "text": "infer 关键字",
+              "link": "/notes/programming/typescript/067-infer 关键字"
+            }
+          ]
+        },
+        {
+          "text": "9. 模块系统",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "模块导出",
+              "link": "/notes/programming/typescript/069-模块导出"
+            },
+            {
+              "text": "模块导入",
+              "link": "/notes/programming/typescript/070-模块导入"
+            },
+            {
+              "text": "默认导出与导入",
+              "link": "/notes/programming/typescript/071-默认导出与导入"
+            },
+            {
+              "text": "重新导出",
+              "link": "/notes/programming/typescript/072-重新导出"
+            },
+            {
+              "text": "动态导入",
+              "link": "/notes/programming/typescript/073-动态导入"
+            },
+            {
+              "text": "模块解析策略",
+              "link": "/notes/programming/typescript/074-模块解析策略"
+            },
+            {
+              "text": "命名空间",
+              "link": "/notes/programming/typescript/075-命名空间"
+            },
+            {
+              "text": "声明合并",
+              "link": "/notes/programming/typescript/076-声明合并"
+            }
+          ]
+        },
+        {
+          "text": "10. 装饰器",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "类装饰器",
+              "link": "/notes/programming/typescript/078-类装饰器"
+            },
+            {
+              "text": "方法装饰器",
+              "link": "/notes/programming/typescript/079-方法装饰器"
+            },
+            {
+              "text": "访问器装饰器",
+              "link": "/notes/programming/typescript/080-访问器装饰器"
+            },
+            {
+              "text": "属性装饰器",
+              "link": "/notes/programming/typescript/081-属性装饰器"
+            },
+            {
+              "text": "参数装饰器",
+              "link": "/notes/programming/typescript/082-参数装饰器"
+            },
+            {
+              "text": "装饰器工厂",
+              "link": "/notes/programming/typescript/083-装饰器工厂"
+            },
+            {
+              "text": "装饰器执行顺序",
+              "link": "/notes/programming/typescript/084-装饰器执行顺序"
+            },
+            {
+              "text": "元数据反射",
+              "link": "/notes/programming/typescript/085-元数据反射"
+            }
+          ]
+        },
+        {
+          "text": "11. 配置选项",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "tsconfig.json 结构",
+              "link": "/notes/programming/typescript/087-tsconfigjson 结构"
+            },
+            {
+              "text": "编译器选项详解",
+              "link": "/notes/programming/typescript/088-编译器选项详解"
+            },
+            {
+              "text": "项目引用",
+              "link": "/notes/programming/typescript/089-项目引用"
+            },
+            {
+              "text": "增量编译",
+              "link": "/notes/programming/typescript/090-增量编译"
+            },
+            {
+              "text": "构建模式",
+              "link": "/notes/programming/typescript/091-构建模式"
+            },
+            {
+              "text": "路径映射",
+              "link": "/notes/programming/typescript/092-路径映射"
+            },
+            {
+              "text": "类型根目录",
+              "link": "/notes/programming/typescript/093-类型根目录"
+            }
+          ]
+        },
+        {
+          "text": "12. 实用工具类型",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Partial&lt;T&gt;",
+              "link": "/notes/programming/typescript/095-PartialT"
+            },
+            {
+              "text": "Required&lt;T&gt;",
+              "link": "/notes/programming/typescript/096-RequiredT"
+            },
+            {
+              "text": "Readonly&lt;T&gt;",
+              "link": "/notes/programming/typescript/097-ReadonlyT"
+            },
+            {
+              "text": "Record&lt;K,T&gt;",
+              "link": "/notes/programming/typescript/098-RecordKT"
+            },
+            {
+              "text": "Pick&lt;T,K&gt;",
+              "link": "/notes/programming/typescript/099-PickTK"
+            },
+            {
+              "text": "Omit&lt;T,K&gt;",
+              "link": "/notes/programming/typescript/100-OmitTK"
+            },
+            {
+              "text": "Exclude&lt;T,U&gt;",
+              "link": "/notes/programming/typescript/101-ExcludeTU"
+            },
+            {
+              "text": "Extract&lt;T,U&gt;",
+              "link": "/notes/programming/typescript/102-ExtractTU"
+            },
+            {
+              "text": "NonNullable&lt;T&gt;",
+              "link": "/notes/programming/typescript/103-NonNullableT"
+            },
+            {
+              "text": "Parameters&lt;T&gt;",
+              "link": "/notes/programming/typescript/104-ParametersT"
+            },
+            {
+              "text": "ConstructorParameters&lt;T&gt;",
+              "link": "/notes/programming/typescript/105-ConstructorParametersT"
+            },
+            {
+              "text": "ReturnType&lt;T&gt;",
+              "link": "/notes/programming/typescript/106-ReturnTypeT"
+            },
+            {
+              "text": "InstanceType&lt;T&gt;",
+              "link": "/notes/programming/typescript/107-InstanceTypeT"
+            },
+            {
+              "text": "ThisParameterType&lt;T&gt;",
+              "link": "/notes/programming/typescript/108-ThisParameterTypeT"
+            },
+            {
+              "text": "OmitThisParameter&lt;T&gt;",
+              "link": "/notes/programming/typescript/109-OmitThisParameterT"
+            },
+            {
+              "text": "ThisType&lt;T&gt;",
+              "link": "/notes/programming/typescript/110-ThisTypeT"
+            }
+          ]
+        },
+        {
+          "text": "13. 类型操作",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "keyof 操作符",
+              "link": "/notes/programming/typescript/112-keyof 操作符"
+            },
+            {
+              "text": "typeof 操作符",
+              "link": "/notes/programming/typescript/113-typeof 操作符"
+            },
+            {
+              "text": "索引访问类型",
+              "link": "/notes/programming/typescript/114-索引访问类型"
+            },
+            {
+              "text": "映射类型修饰符",
+              "link": "/notes/programming/typescript/115-映射类型修饰符"
+            },
+            {
+              "text": "模板字面量类型",
+              "link": "/notes/programming/typescript/116-模板字面量类型"
+            },
+            {
+              "text": "字符串字面量类型操作",
+              "link": "/notes/programming/typescript/117-字符串字面量类型操作"
+            }
+          ]
+        },
+        {
+          "text": "14. 声明文件",
+          "collapsed": true,
+          "items": [
+            {
+              "text": ".d.ts 文件",
+              "link": "/notes/programming/typescript/119-dts 文件"
+            },
+            {
+              "text": "全局声明",
+              "link": "/notes/programming/typescript/120-全局声明"
+            },
+            {
+              "text": "模块声明",
+              "link": "/notes/programming/typescript/121-模块声明"
+            },
+            {
+              "text": "声明合并",
+              "link": "/notes/programming/typescript/122-声明合并"
+            },
+            {
+              "text": "环境声明",
+              "link": "/notes/programming/typescript/123-环境声明"
+            },
+            {
+              "text": "第三方库声明",
+              "link": "/notes/programming/typescript/124-第三方库声明"
+            }
+          ]
+        },
+        {
+          "text": "15. JSX 支持",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "基本 JSX 语法",
+              "link": "/notes/programming/typescript/126-基本 JSX 语法"
+            },
+            {
+              "text": "类型检查",
+              "link": "/notes/programming/typescript/127-类型检查"
+            },
+            {
+              "text": "固有元素",
+              "link": "/notes/programming/typescript/128-固有元素"
+            },
+            {
+              "text": "基于值的元素",
+              "link": "/notes/programming/typescript/129-基于值的元素"
+            },
+            {
+              "text": "函数组件",
+              "link": "/notes/programming/typescript/130-函数组件"
+            },
+            {
+              "text": "类组件",
+              "link": "/notes/programming/typescript/131-类组件"
+            },
+            {
+              "text": "属性类型检查",
+              "link": "/notes/programming/typescript/132-属性类型检查"
+            },
+            {
+              "text": "Children 类型",
+              "link": "/notes/programming/typescript/133-Children 类型"
+            }
+          ]
+        },
+        {
+          "text": "16. 迭代器和生成器",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "可迭代接口",
+              "link": "/notes/programming/typescript/135-可迭代接口"
+            },
+            {
+              "text": "生成器函数",
+              "link": "/notes/programming/typescript/136-生成器函数"
+            },
+            {
+              "text": "for..of 语句",
+              "link": "/notes/programming/typescript/137-forof 语句"
+            },
+            {
+              "text": "Iterator 和 Generator 类型",
+              "link": "/notes/programming/typescript/138-Iterator 和 Generator 类型"
+            }
+          ]
+        },
+        {
+          "text": "17. 模块解析",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "相对与非相对模块导入",
+              "link": "/notes/programming/typescript/140-相对与非相对模块导入"
+            },
+            {
+              "text": "模块解析策略",
+              "link": "/notes/programming/typescript/141-模块解析策略"
+            },
+            {
+              "text": "路径映射配置",
+              "link": "/notes/programming/typescript/142-路径映射配置"
+            },
+            {
+              "text": "baseUrl 配置",
+              "link": "/notes/programming/typescript/143-baseUrl 配置"
+            },
+            {
+              "text": "rootDirs 配置",
+              "link": "/notes/programming/typescript/144-rootDirs 配置"
+            }
+          ]
+        },
+        {
+          "text": "18. 命名空间 (Namespaces)",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 命名空间语法",
+              "link": "/notes/programming/typescript/146-1 命名空间语法"
+            },
+            {
+              "text": "2. 多文件命名空间",
+              "link": "/notes/programming/typescript/147-2 多文件命名空间"
+            },
+            {
+              "text": "3. 别名",
+              "link": "/notes/programming/typescript/148-3 别名"
+            },
+            {
+              "text": "4. 与模块的区别",
+              "link": "/notes/programming/typescript/149-4 与模块的区别"
+            },
+            {
+              "text": "最佳实践",
+              "link": "/notes/programming/typescript/150-最佳实践"
+            }
+          ]
+        },
+        {
+          "text": "19. 三斜线指令 (Triple-Slash Directives)",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. /// &lt;reference path=\"...\" /&gt;",
+              "link": "/notes/programming/typescript/152-1  reference path"
+            },
+            {
+              "text": "2. /// &lt;reference types=\"...\" /&gt;",
+              "link": "/notes/programming/typescript/153-2  reference types"
+            },
+            {
+              "text": "3. /// &lt;reference lib=\"...\" /&gt;",
+              "link": "/notes/programming/typescript/154-3  reference lib"
+            },
+            {
+              "text": "4. /// &lt;reference no-default-lib=\"true\"/&gt;",
+              "link": "/notes/programming/typescript/155-4  reference no-default-libtrue"
+            },
+            {
+              "text": "综合应用示例",
+              "link": "/notes/programming/typescript/156-综合应用示例"
+            },
+            {
+              "text": "编译器行为",
+              "link": "/notes/programming/typescript/157-编译器行为"
+            },
+            {
+              "text": "最佳实践",
+              "link": "/notes/programming/typescript/158-最佳实践"
+            }
+          ]
+        },
+        {
+          "text": "20. 与主流框架集成",
+          "link": "/notes/programming/typescript/159-20 与主流框架集成"
+        },
+        {
+          "text": "21. 性能优化",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 编译性能优化",
+              "link": "/notes/programming/typescript/161-1 编译性能优化"
+            },
+            {
+              "text": "2. 类型检查性能",
+              "link": "/notes/programming/typescript/162-2 类型检查性能"
+            },
+            {
+              "text": "3. 增量编译",
+              "link": "/notes/programming/typescript/163-3 增量编译"
+            },
+            {
+              "text": "4. 项目引用优化",
+              "link": "/notes/programming/typescript/164-4 项目引用优化"
+            },
+            {
+              "text": "5. 构建工具集成",
+              "link": "/notes/programming/typescript/165-5 构建工具集成"
+            },
+            {
+              "text": "性能监控和分析",
+              "link": "/notes/programming/typescript/166-性能监控和分析"
+            },
+            {
+              "text": "最佳实践总结",
+              "link": "/notes/programming/typescript/167-最佳实践总结"
+            }
+          ]
+        },
+        {
+          "text": "22. 调试技巧",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. Source Maps 配置",
+              "link": "/notes/programming/typescript/169-1 Source Maps 配置"
+            },
+            {
+              "text": "2. 调试器配置",
+              "link": "/notes/programming/typescript/170-2 调试器配置"
+            },
+            {
+              "text": "3. 类型错误诊断",
+              "link": "/notes/programming/typescript/171-3 类型错误诊断"
+            },
+            {
+              "text": "4. 编译错误处理",
+              "link": "/notes/programming/typescript/172-4 编译错误处理"
+            },
+            {
+              "text": "调试最佳实践",
+              "link": "/notes/programming/typescript/173-调试最佳实践"
+            }
+          ]
+        },
+        {
+          "text": "23. 测试策略",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 单元测试配置",
+              "link": "/notes/programming/typescript/175-1 单元测试配置"
+            },
+            {
+              "text": "2. 类型测试",
+              "link": "/notes/programming/typescript/176-2 类型测试"
+            },
+            {
+              "text": "3. 集成测试",
+              "link": "/notes/programming/typescript/177-3 集成测试"
+            },
+            {
+              "text": "4. 端到端测试",
+              "link": "/notes/programming/typescript/178-4 端到端测试"
+            },
+            {
+              "text": "测试最佳实践",
+              "link": "/notes/programming/typescript/179-测试最佳实践"
+            }
+          ]
+        },
+        {
+          "text": "24. 最佳实践",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 类型设计原则",
+              "link": "/notes/programming/typescript/181-1 类型设计原则"
+            },
+            {
+              "text": "2. 项目结构规范",
+              "link": "/notes/programming/typescript/182-2 项目结构规范"
+            },
+            {
+              "text": "3. 命名约定",
+              "link": "/notes/programming/typescript/183-3 命名约定"
+            },
+            {
+              "text": "4. 错误处理模式",
+              "link": "/notes/programming/typescript/184-4 错误处理模式"
+            },
+            {
+              "text": "5. 代码组织",
+              "link": "/notes/programming/typescript/185-5 代码组织"
+            },
+            {
+              "text": "6. 文档编写",
+              "link": "/notes/programming/typescript/186-6 文档编写"
+            },
+            {
+              "text": "📁 项目结构",
+              "link": "/notes/programming/typescript/187-项目结构"
+            },
+            {
+              "text": "🛠️ 技术栈",
+              "link": "/notes/programming/typescript/188-技术栈"
+            },
+            {
+              "text": "📖 API 文档",
+              "link": "/notes/programming/typescript/189-API 文档"
+            },
+            {
+              "text": "🧪 测试",
+              "link": "/notes/programming/typescript/190-测试"
+            },
+            {
+              "text": "📈 性能优化",
+              "link": "/notes/programming/typescript/191-性能优化"
+            },
+            {
+              "text": "🤝 贡献指南",
+              "link": "/notes/programming/typescript/192-贡献指南"
+            },
+            {
+              "text": "📄 许可证",
+              "link": "/notes/programming/typescript/193-许可证"
+            },
+            {
+              "text": "综合最佳实践示例",
+              "link": "/notes/programming/typescript/194-综合最佳实践示例"
+            }
+          ]
+        },
+        {
+          "text": "25. 生态系统",
+          "link": "/notes/programming/typescript/195-25 生态系统"
+        },
+        {
+          "text": "26. 高级特性",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 混入（Mixins）",
+              "link": "/notes/programming/typescript/197-1 混入Mixins"
+            },
+            {
+              "text": "2. 模块增强",
+              "link": "/notes/programming/typescript/198-2 模块增强"
+            },
+            {
+              "text": "3. 全局增强",
+              "link": "/notes/programming/typescript/199-3 全局增强"
+            },
+            {
+              "text": "4. 条件类型分布式",
+              "link": "/notes/programming/typescript/200-4 条件类型分布式"
+            },
+            {
+              "text": "5. 映射类型高级用法",
+              "link": "/notes/programming/typescript/201-5 映射类型高级用法"
+            },
+            {
+              "text": "6. 模板字面量类型高级用法",
+              "link": "/notes/programming/typescript/202-6 模板字面量类型高级用法"
+            }
+          ]
+        },
+        {
+          "text": "27. 版本特性演进",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. TypeScript 1.x 特性",
+              "link": "/notes/programming/typescript/204-1 TypeScript 1x 特性"
+            },
+            {
+              "text": "2. TypeScript 2.x 特性",
+              "link": "/notes/programming/typescript/205-2 TypeScript 2x 特性"
+            },
+            {
+              "text": "3. TypeScript 3.x 特性",
+              "link": "/notes/programming/typescript/206-3 TypeScript 3x 特性"
+            },
+            {
+              "text": "4. TypeScript 4.x 特性",
+              "link": "/notes/programming/typescript/207-4 TypeScript 4x 特性"
+            },
+            {
+              "text": "5. TypeScript 5.x 特性",
+              "link": "/notes/programming/typescript/208-5 TypeScript 5x 特性"
+            },
+            {
+              "text": "6. 未来发展方向",
+              "link": "/notes/programming/typescript/209-6 未来发展方向"
+            }
+          ]
+        },
+        {
+          "text": "28. 常见问题解决",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 类型兼容性问题",
+              "link": "/notes/programming/typescript/211-1 类型兼容性问题"
+            },
+            {
+              "text": "2. 循环引用问题",
+              "link": "/notes/programming/typescript/212-2 循环引用问题"
+            },
+            {
+              "text": "3. 模块解析问题",
+              "link": "/notes/programming/typescript/213-3 模块解析问题"
+            },
+            {
+              "text": "4. 性能问题诊断",
+              "link": "/notes/programming/typescript/214-4 性能问题诊断"
+            },
+            {
+              "text": "5. 编译错误处理",
+              "link": "/notes/programming/typescript/215-5 编译错误处理"
+            },
+            {
+              "text": "6. 运行时类型检查",
+              "link": "/notes/programming/typescript/216-6 运行时类型检查"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/golang/": [
+    {
+      "text": "Golang",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/golang/"
+        },
+        {
+          "text": "一、基础入门篇详细讲解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1.1 Go语言概述",
+              "link": "/notes/programming/golang/002-11 Go语言概述"
+            },
+            {
+              "text": "1.2 环境搭建",
+              "link": "/notes/programming/golang/003-12 环境搭建"
+            },
+            {
+              "text": "1.3 基础语法",
+              "link": "/notes/programming/golang/004-13 基础语法"
+            }
+          ]
+        },
+        {
+          "text": "二、核心语法篇",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "2.1 变量和常量",
+              "link": "/notes/programming/golang/006-21 变量和常量"
+            },
+            {
+              "text": "2.2 数据类型",
+              "link": "/notes/programming/golang/007-22 数据类型"
+            },
+            {
+              "text": "2.3 运算符",
+              "link": "/notes/programming/golang/008-23 运算符"
+            },
+            {
+              "text": "2.4 流程控制",
+              "link": "/notes/programming/golang/009-24 流程控制"
+            }
+          ]
+        },
+        {
+          "text": "三、函数篇",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "3.1 函数基础",
+              "link": "/notes/programming/golang/011-31 函数基础"
+            },
+            {
+              "text": "3.2 高级函数特性",
+              "link": "/notes/programming/golang/012-32 高级函数特性"
+            },
+            {
+              "text": "3.3 错误处理",
+              "link": "/notes/programming/golang/013-33 错误处理"
+            }
+          ]
+        },
+        {
+          "text": "四、面向对象",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "4.1 结构体",
+              "link": "/notes/programming/golang/015-41 结构体"
+            },
+            {
+              "text": "4.2 接口",
+              "link": "/notes/programming/golang/016-42 接口"
+            },
+            {
+              "text": "4.3 面向对象特性",
+              "link": "/notes/programming/golang/017-43 面向对象特性"
+            }
+          ]
+        },
+        {
+          "text": "五、并发编程",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "5.1 Goroutine",
+              "link": "/notes/programming/golang/019-51 Goroutine"
+            },
+            {
+              "text": "5.2 Channel",
+              "link": "/notes/programming/golang/020-52 Channel"
+            },
+            {
+              "text": "5.3 同步机制",
+              "link": "/notes/programming/golang/021-53 同步机制"
+            },
+            {
+              "text": "5.4 并发模式",
+              "link": "/notes/programming/golang/022-54 并发模式"
+            }
+          ]
+        },
+        {
+          "text": "六、标准库",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "6.1 常用标准库",
+              "link": "/notes/programming/golang/024-61 常用标准库"
+            },
+            {
+              "text": "6.2 文件操作",
+              "link": "/notes/programming/golang/025-62 文件操作"
+            },
+            {
+              "text": "6.3 网络编程",
+              "link": "/notes/programming/golang/026-63 网络编程"
+            },
+            {
+              "text": "6.4 数据库操作",
+              "link": "/notes/programming/golang/027-64 数据库操作"
+            }
+          ]
+        },
+        {
+          "text": "七、进阶特性",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "7.1 反射",
+              "link": "/notes/programming/golang/029-71 反射"
+            },
+            {
+              "text": "7.2 泛型（Go 1.18+）",
+              "link": "/notes/programming/golang/030-72 泛型Go 118"
+            },
+            {
+              "text": "7.3 内存管理",
+              "link": "/notes/programming/golang/031-73 内存管理"
+            },
+            {
+              "text": "7.4 性能分析",
+              "link": "/notes/programming/golang/032-74 性能分析"
+            }
+          ]
+        },
+        {
+          "text": "八、工程实践",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "8.1 项目结构",
+              "link": "/notes/programming/golang/034-81 项目结构"
+            },
+            {
+              "text": "8.2 测试",
+              "link": "/notes/programming/golang/035-82 测试"
+            },
+            {
+              "text": "8.3 日志处理",
+              "link": "/notes/programming/golang/036-83 日志处理"
+            },
+            {
+              "text": "8.4 配置管理",
+              "link": "/notes/programming/golang/037-84 配置管理"
+            },
+            {
+              "text": "8.5 构建和部署",
+              "link": "/notes/programming/golang/038-85 构建和部署"
+            }
+          ]
+        },
+        {
+          "text": "九、Web开发详解",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "9.1 Web框架",
+              "link": "/notes/programming/golang/040-91 Web框架"
+            },
+            {
+              "text": "9.2 中间件",
+              "link": "/notes/programming/golang/041-92 中间件"
+            },
+            {
+              "text": "9.3 路由管理",
+              "link": "/notes/programming/golang/042-93 路由管理"
+            },
+            {
+              "text": "9.4 模板引擎",
+              "link": "/notes/programming/golang/043-94 模板引擎"
+            },
+            {
+              "text": "9.5 API开发",
+              "link": "/notes/programming/golang/044-95 API开发"
+            }
+          ]
+        },
+        {
+          "text": "十、微服务篇",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "10.1 微服务架构",
+              "link": "/notes/programming/golang/046-101 微服务架构"
+            },
+            {
+              "text": "10.2 gRPC",
+              "link": "/notes/programming/golang/047-102 gRPC"
+            },
+            {
+              "text": "10.3 服务发现",
+              "link": "/notes/programming/golang/048-103 服务发现"
+            },
+            {
+              "text": "10.4 配置中心",
+              "link": "/notes/programming/golang/049-104 配置中心"
+            },
+            {
+              "text": "10.5 分布式追踪",
+              "link": "/notes/programming/golang/050-105 分布式追踪"
+            }
+          ]
+        },
+        {
+          "text": "十一、数据库",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "11.1 关系型数据库",
+              "link": "/notes/programming/golang/052-111 关系型数据库"
+            },
+            {
+              "text": "11.2 NoSQL数据库",
+              "link": "/notes/programming/golang/053-112 NoSQL数据库"
+            },
+            {
+              "text": "11.3 数据库优化",
+              "link": "/notes/programming/golang/054-113 数据库优化"
+            }
+          ]
+        },
+        {
+          "text": "十二、安全",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "12.1 Web安全",
+              "link": "/notes/programming/golang/056-121 Web安全"
+            },
+            {
+              "text": "12.2 加密解密",
+              "link": "/notes/programming/golang/057-122 加密解密"
+            },
+            {
+              "text": "12.3 安全最佳实践",
+              "link": "/notes/programming/golang/058-123 安全最佳实践"
+            }
+          ]
+        },
+        {
+          "text": "十三、性能优化",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "13.1 性能分析工具",
+              "link": "/notes/programming/golang/060-131 性能分析工具"
+            },
+            {
+              "text": "13.2 代码优化",
+              "link": "/notes/programming/golang/061-132 代码优化"
+            },
+            {
+              "text": "13.3 系统优化",
+              "link": "/notes/programming/golang/062-133 系统优化"
+            }
+          ]
+        },
+        {
+          "text": "十四、实战项目篇",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "14.1 Web应用项目",
+              "link": "/notes/programming/golang/064-141 Web应用项目"
+            },
+            {
+              "text": "14.2 微服务项目",
+              "link": "/notes/programming/golang/065-142 微服务项目"
+            },
+            {
+              "text": "14.3 工具类项目",
+              "link": "/notes/programming/golang/066-143 工具类项目"
+            },
+            {
+              "text": "14.4 企业级项目",
+              "link": "/notes/programming/golang/067-144 企业级项目"
+            }
+          ]
+        },
+        {
+          "text": "十五、学习资源和进阶",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "15.1 学习资源",
+              "link": "/notes/programming/golang/069-151 学习资源"
+            },
+            {
+              "text": "15.2 最佳实践",
+              "link": "/notes/programming/golang/070-152 最佳实践"
+            },
+            {
+              "text": "15.3 持续学习",
+              "link": "/notes/programming/golang/071-153 持续学习"
+            }
+          ]
+        },
+        {
+          "text": "十六、补充专题篇",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "16.1 网络编程深入",
+              "link": "/notes/programming/golang/073-161 网络编程深入"
+            },
+            {
+              "text": "16.2 系统编程",
+              "link": "/notes/programming/golang/074-162 系统编程"
+            },
+            {
+              "text": "16.3 云原生技术",
+              "link": "/notes/programming/golang/075-163 云原生技术"
+            },
+            {
+              "text": "16.4 新特性追踪",
+              "link": "/notes/programming/golang/076-164 新特性追踪"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/programming/kotlin/": [
+    {
+      "text": "kotlin",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/programming/kotlin/"
+        },
+        {
+          "text": "Kotlin 类型",
+          "link": "/notes/programming/kotlin/001-Kotlin 类型"
+        },
+        {
+          "text": "控制循环",
+          "link": "/notes/programming/kotlin/002-控制循环"
+        },
+        {
+          "text": "包与导入",
+          "link": "/notes/programming/kotlin/003-包与导入"
+        },
+        {
+          "text": "类与对象",
+          "link": "/notes/programming/kotlin/004-类与对象"
+        },
+        {
+          "text": "函数与函数式编程",
+          "link": "/notes/programming/kotlin/005-函数与函数式编程"
+        },
+        {
+          "text": "空安全 (Null Safety)",
+          "link": "/notes/programming/kotlin/006-空安全 Null Safety"
+        },
+        {
+          "text": "相等性 (Equality)",
+          "link": "/notes/programming/kotlin/007-相等性 Equality"
+        },
+        {
+          "text": "this 表达式",
+          "link": "/notes/programming/kotlin/008-this 表达式"
+        },
+        {
+          "text": "Kotlin协程",
+          "link": "/notes/programming/kotlin/009-Kotlin协程"
+        },
+        {
+          "text": "Kotlin 注解 (Annotations)",
+          "link": "/notes/programming/kotlin/010-Kotlin 注解 Annotations"
+        },
+        {
+          "text": "Kotlin 解构声明",
+          "link": "/notes/programming/kotlin/011-Kotlin 解构声明"
+        },
+        {
+          "text": "Kotlin 反射",
+          "link": "/notes/programming/kotlin/012-Kotlin 反射"
+        },
+        {
+          "text": "读取标准输入输出 (Standard I/O in Kotlin)",
+          "link": "/notes/programming/kotlin/013-读取标准输入输出 Standard IO in Kotlin"
+        },
+        {
+          "text": "选择加入要求 (Opt-in Requirements)",
+          "link": "/notes/programming/kotlin/014-选择加入要求 Opt-in Requirements"
+        },
+        {
+          "text": "作用域函数 (Scope Functions)",
+          "link": "/notes/programming/kotlin/015-作用域函数 Scope Functions"
+        },
+        {
+          "text": "时间度量 (Time Measurement)",
+          "link": "/notes/programming/kotlin/016-时间度量 Time Measurement"
+        },
+        {
+          "text": "综合练习",
+          "link": "/notes/programming/kotlin/017-综合练习"
+        },
+        {
+          "text": "Gradle (build.gradle.kts)",
+          "link": "/notes/programming/kotlin/018-Gradle buildgradlekts"
+        },
+        {
+          "text": "Kotlin Multiplatform",
+          "link": "/notes/programming/kotlin/019-Kotlin Multiplatform"
+        },
+        {
+          "text": "Kotlin 常用库",
+          "link": "/notes/programming/kotlin/020-Kotlin 常用库"
+        }
+      ]
+    }
+  ],
+  "/notes/system/operating-system/": [
+    {
+      "text": "操作系统",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/system/operating-system/"
+        },
+        {
+          "text": "一. 进程 vs 线程",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "定义",
+              "link": "/notes/system/operating-system/002-定义"
+            },
+            {
+              "text": "区别",
+              "link": "/notes/system/operating-system/003-区别"
+            },
+            {
+              "text": "2. 应用场景",
+              "link": "/notes/system/operating-system/004-2 应用场景"
+            },
+            {
+              "text": "3. 总结",
+              "link": "/notes/system/operating-system/005-3 总结"
+            }
+          ]
+        },
+        {
+          "text": "二. 死锁的产生条件和解决办法",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "产生条件",
+              "link": "/notes/system/operating-system/007-产生条件"
+            },
+            {
+              "text": "解决办法",
+              "link": "/notes/system/operating-system/008-解决办法"
+            }
+          ]
+        },
+        {
+          "text": "三. 内存管理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "3.1. 分页（Paging）",
+              "link": "/notes/system/operating-system/010-31 分页Paging"
+            },
+            {
+              "text": "3.2. 分段（Segmentation）",
+              "link": "/notes/system/operating-system/011-32 分段Segmentation"
+            },
+            {
+              "text": "3.3. 分页与分段的对比",
+              "link": "/notes/system/operating-system/012-33 分页与分段的对比"
+            },
+            {
+              "text": "3.4. 多级页表（Multi-level Page Table）",
+              "link": "/notes/system/operating-system/013-34 多级页表Multi-level Page Table"
+            },
+            {
+              "text": "3.5. 段页式内存管理（Segmented Paging）",
+              "link": "/notes/system/operating-system/014-35 段页式内存管理Segmented Paging"
+            }
+          ]
+        },
+        {
+          "text": "四. 虚拟内存管理（Virtual Memory Management）",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "虚存技术的引入",
+              "link": "/notes/system/operating-system/016-虚存技术的引入"
+            },
+            {
+              "text": "局部性原理和虚拟存储特征",
+              "link": "/notes/system/operating-system/017-局部性原理和虚拟存储特征"
+            },
+            {
+              "text": "请求分页存储管理",
+              "link": "/notes/system/operating-system/018-请求分页存储管理"
+            },
+            {
+              "text": "页面置换算法",
+              "link": "/notes/system/operating-system/019-页面置换算法"
+            }
+          ]
+        },
+        {
+          "text": "五、文件系统",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 文件系统的基本概念",
+              "link": "/notes/system/operating-system/021-1 文件系统的基本概念"
+            },
+            {
+              "text": "2. 文件系统的组成",
+              "link": "/notes/system/operating-system/022-2 文件系统的组成"
+            },
+            {
+              "text": "3. 文件系统的功能",
+              "link": "/notes/system/operating-system/023-3 文件系统的功能"
+            },
+            {
+              "text": "4. 常见的文件系统类型",
+              "link": "/notes/system/operating-system/024-4 常见的文件系统类型"
+            },
+            {
+              "text": "5. 文件系统的层次结构",
+              "link": "/notes/system/operating-system/025-5 文件系统的层次结构"
+            },
+            {
+              "text": "6. 文件系统的挂载与卸载",
+              "link": "/notes/system/operating-system/026-6 文件系统的挂载与卸载"
+            },
+            {
+              "text": "7. 文件系统的性能优化",
+              "link": "/notes/system/operating-system/027-7 文件系统的性能优化"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/engineering/database/": [
+    {
+      "text": "数据库原理",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/engineering/database/"
+        },
+        {
+          "text": "1. SQL概述",
+          "link": "/notes/engineering/database/001-1 SQL概述"
+        },
+        {
+          "text": "2. 数据库基础",
+          "link": "/notes/engineering/database/002-2 数据库基础"
+        },
+        {
+          "text": "3. SQL基本语法",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "SQL语句的结构与书写规范",
+              "link": "/notes/engineering/database/004-SQL语句的结构与书写规范"
+            },
+            {
+              "text": "注释",
+              "link": "/notes/engineering/database/005-注释"
+            },
+            {
+              "text": "SQL关键字",
+              "link": "/notes/engineering/database/006-SQL关键字"
+            }
+          ]
+        },
+        {
+          "text": "4. 数据查询（SELECT）",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "4.1 基本查询",
+              "link": "/notes/engineering/database/008-41 基本查询"
+            },
+            {
+              "text": "4.2 条件查询",
+              "link": "/notes/engineering/database/009-42 条件查询"
+            },
+            {
+              "text": "4.3 排序",
+              "link": "/notes/engineering/database/010-43 排序"
+            },
+            {
+              "text": "4.4 分组与聚合",
+              "link": "/notes/engineering/database/011-44 分组与聚合"
+            },
+            {
+              "text": "4.5 连接查询",
+              "link": "/notes/engineering/database/012-45 连接查询"
+            },
+            {
+              "text": "4.6 子查询",
+              "link": "/notes/engineering/database/013-46 子查询"
+            }
+          ]
+        },
+        {
+          "text": "5. 数据操作（DML - Data Manipulation Language）",
+          "link": "/notes/engineering/database/014-5 数据操作DML - Data Manipulation Language"
+        },
+        {
+          "text": "6. 数据定义（DDL - Data Definition Language）",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 创建表：CREATE TABLE",
+              "link": "/notes/engineering/database/016-1 创建表CREATE TABLE"
+            },
+            {
+              "text": "2. 修改表：ALTER TABLE",
+              "link": "/notes/engineering/database/017-2 修改表ALTER TABLE"
+            },
+            {
+              "text": "3. 删除表：DROP TABLE",
+              "link": "/notes/engineering/database/018-3 删除表DROP TABLE"
+            },
+            {
+              "text": "4. 创建索引：CREATE INDEX",
+              "link": "/notes/engineering/database/019-4 创建索引CREATE INDEX"
+            },
+            {
+              "text": "5. 删除索引：DROP INDEX",
+              "link": "/notes/engineering/database/020-5 删除索引DROP INDEX"
+            }
+          ]
+        },
+        {
+          "text": "7. 数据控制（DCL - Data Control Language）",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 授权（GRANT）",
+              "link": "/notes/engineering/database/022-1 授权GRANT"
+            },
+            {
+              "text": "2. 撤销权限（REVOKE）",
+              "link": "/notes/engineering/database/023-2 撤销权限REVOKE"
+            },
+            {
+              "text": "3. 权限管理的实际应用",
+              "link": "/notes/engineering/database/024-3 权限管理的实际应用"
+            }
+          ]
+        },
+        {
+          "text": "8. 事务管理",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 事务的基本操作",
+              "link": "/notes/engineering/database/026-1 事务的基本操作"
+            },
+            {
+              "text": "2. ACID 特性",
+              "link": "/notes/engineering/database/027-2 ACID 特性"
+            },
+            {
+              "text": "3. 事务隔离级别",
+              "link": "/notes/engineering/database/028-3 事务隔离级别"
+            },
+            {
+              "text": "4. 事务管理的实际应用",
+              "link": "/notes/engineering/database/029-4 事务管理的实际应用"
+            },
+            {
+              "text": "5. 注意事项",
+              "link": "/notes/engineering/database/030-5 注意事项"
+            }
+          ]
+        },
+        {
+          "text": "9. 高级功能",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "9.1 视图（View）",
+              "link": "/notes/engineering/database/032-91 视图View"
+            },
+            {
+              "text": "9.2 存储过程与函数",
+              "link": "/notes/engineering/database/033-92 存储过程与函数"
+            },
+            {
+              "text": "9.3 触发器（Trigger）",
+              "link": "/notes/engineering/database/034-93 触发器Trigger"
+            },
+            {
+              "text": "9.4 窗口函数",
+              "link": "/notes/engineering/database/035-94 窗口函数"
+            }
+          ]
+        },
+        {
+          "text": "10. SQL优化",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 索引的使用与优化",
+              "link": "/notes/engineering/database/037-1 索引的使用与优化"
+            },
+            {
+              "text": "2. 查询执行计划（EXPLAIN）",
+              "link": "/notes/engineering/database/038-2 查询执行计划EXPLAIN"
+            },
+            {
+              "text": "3. 避免全表扫描",
+              "link": "/notes/engineering/database/039-3 避免全表扫描"
+            },
+            {
+              "text": "4. 优化 JOIN 操作",
+              "link": "/notes/engineering/database/040-4 优化 JOIN 操作"
+            }
+          ]
+        },
+        {
+          "text": "11. 常见问题与实践",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "SQL注入及其防范",
+              "link": "/notes/engineering/database/042-SQL注入及其防范"
+            },
+            {
+              "text": "处理NULL值",
+              "link": "/notes/engineering/database/043-处理NULL值"
+            },
+            {
+              "text": "分页查询（LIMIT/OFFSET）",
+              "link": "/notes/engineering/database/044-分页查询LIMITOFFSET"
+            },
+            {
+              "text": "时间与日期处理",
+              "link": "/notes/engineering/database/045-时间与日期处理"
+            }
+          ]
+        },
+        {
+          "text": "12. 数据库设计与规范化",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. 数据建模（ER图）",
+              "link": "/notes/engineering/database/047-1 数据建模ER图"
+            },
+            {
+              "text": "2. 设计高效的数据表",
+              "link": "/notes/engineering/database/048-2 设计高效的数据表"
+            },
+            {
+              "text": "3. 数据库性能调优",
+              "link": "/notes/engineering/database/049-3 数据库性能调优"
+            }
+          ]
+        },
+        {
+          "text": "NoSQL数据库基本概念",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "1. Redis简介",
+              "link": "/notes/engineering/database/051-1 Redis简介"
+            },
+            {
+              "text": "2. MongoDB简介",
+              "link": "/notes/engineering/database/052-2 MongoDB简介"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/engineering/network-engineering/": [
+    {
+      "text": "网络工程",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/engineering/network-engineering/"
+        },
+        {
+          "text": "TCP/IP网络模型 和 OSI网络模型",
+          "link": "/notes/engineering/network-engineering/001-TCPIP网络模型 和 OSI网络模型"
+        },
+        {
+          "text": "IP协议的工作原理",
+          "link": "/notes/engineering/network-engineering/002-IP协议的工作原理"
+        },
+        {
+          "text": "TCP协议的工作原理",
+          "link": "/notes/engineering/network-engineering/003-TCP协议的工作原理"
+        },
+        {
+          "text": "UDP协议的工作原理",
+          "link": "/notes/engineering/network-engineering/004-UDP协议的工作原理"
+        },
+        {
+          "text": "HTTP协议的工作原理",
+          "link": "/notes/engineering/network-engineering/005-HTTP协议的工作原理"
+        },
+        {
+          "text": "HTTP,TCP,UDP,IP的区别与联系",
+          "link": "/notes/engineering/network-engineering/006-HTTPTCPUDPIP的区别与联系"
+        },
+        {
+          "text": "三次握手和四次挥手",
+          "link": "/notes/engineering/network-engineering/007-三次握手和四次挥手"
+        },
+        {
+          "text": "二次握手和三次挥手是否可行?",
+          "link": "/notes/engineering/network-engineering/008-二次握手和三次挥手是否可行"
+        },
+        {
+          "text": "HTTP和HTTPS的区别",
+          "link": "/notes/engineering/network-engineering/009-HTTP和HTTPS的区别"
+        },
+        {
+          "text": "常见的网络攻击及防御手段",
+          "link": "/notes/engineering/network-engineering/010-常见的网络攻击及防御手段"
+        },
+        {
+          "text": "其他内容",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "OSI 模型",
+              "link": "/notes/engineering/network-engineering/002-OSI 模型"
+            },
+            {
+              "text": "TCPIP 模型",
+              "link": "/notes/engineering/network-engineering/003-TCPIP 模型"
+            },
+            {
+              "text": "1 数据封装",
+              "link": "/notes/engineering/network-engineering/005-1 数据封装"
+            },
+            {
+              "text": "2 路由选择",
+              "link": "/notes/engineering/network-engineering/006-2 路由选择"
+            },
+            {
+              "text": "3 数据传输",
+              "link": "/notes/engineering/network-engineering/007-3 数据传输"
+            },
+            {
+              "text": "4 数据重组",
+              "link": "/notes/engineering/network-engineering/008-4 数据重组"
+            },
+            {
+              "text": "5 错误处理与控制",
+              "link": "/notes/engineering/network-engineering/009-5 错误处理与控制"
+            },
+            {
+              "text": "1 面向连接",
+              "link": "/notes/engineering/network-engineering/011-1 面向连接"
+            },
+            {
+              "text": "2 数据分段与重组",
+              "link": "/notes/engineering/network-engineering/012-2 数据分段与重组"
+            },
+            {
+              "text": "3 流量控制",
+              "link": "/notes/engineering/network-engineering/013-3 流量控制"
+            },
+            {
+              "text": "4 拥塞控制",
+              "link": "/notes/engineering/network-engineering/014-4 拥塞控制"
+            },
+            {
+              "text": "5 可靠性",
+              "link": "/notes/engineering/network-engineering/015-5 可靠性"
+            },
+            {
+              "text": "6 连接终止",
+              "link": "/notes/engineering/network-engineering/016-6 连接终止"
+            },
+            {
+              "text": "1 无连接",
+              "link": "/notes/engineering/network-engineering/018-1 无连接"
+            },
+            {
+              "text": "2 数据封装",
+              "link": "/notes/engineering/network-engineering/019-2 数据封装"
+            },
+            {
+              "text": "3 简单性和效率",
+              "link": "/notes/engineering/network-engineering/020-3 简单性和效率"
+            },
+            {
+              "text": "4 不保证可靠性",
+              "link": "/notes/engineering/network-engineering/021-4 不保证可靠性"
+            },
+            {
+              "text": "5 广播和多播支持",
+              "link": "/notes/engineering/network-engineering/022-5 广播和多播支持"
+            },
+            {
+              "text": "1 请求-响应模型",
+              "link": "/notes/engineering/network-engineering/024-1 请求-响应模型"
+            },
+            {
+              "text": "2 请求方法",
+              "link": "/notes/engineering/network-engineering/025-2 请求方法"
+            },
+            {
+              "text": "HTTP 状态码分类",
+              "link": "/notes/engineering/network-engineering/026-HTTP 状态码分类"
+            },
+            {
+              "text": "常用状态码详解完整版",
+              "link": "/notes/engineering/network-engineering/027-常用状态码详解完整版"
+            },
+            {
+              "text": "推荐使用建议RESTful API 场景",
+              "link": "/notes/engineering/network-engineering/028-推荐使用建议RESTful API 场景"
+            },
+            {
+              "text": "小贴士",
+              "link": "/notes/engineering/network-engineering/029-小贴士"
+            },
+            {
+              "text": "4 版本",
+              "link": "/notes/engineering/network-engineering/030-4 版本"
+            },
+            {
+              "text": "HTTPTCPUDPIP的区别与联系",
+              "link": "/notes/engineering/network-engineering/031-HTTPTCPUDPIP的区别与联系"
+            },
+            {
+              "text": "三次握手",
+              "link": "/notes/engineering/network-engineering/033-三次握手"
+            },
+            {
+              "text": "四次挥手",
+              "link": "/notes/engineering/network-engineering/034-四次挥手"
+            },
+            {
+              "text": "三次握手改为二次",
+              "link": "/notes/engineering/network-engineering/036-三次握手改为二次"
+            },
+            {
+              "text": "四次挥手改为三次",
+              "link": "/notes/engineering/network-engineering/037-四次挥手改为三次"
+            },
+            {
+              "text": "HTTP和HTTPS的区别",
+              "link": "/notes/engineering/network-engineering/038-HTTP和HTTPS的区别"
+            },
+            {
+              "text": "1DDoS攻击分布式拒绝服务攻击",
+              "link": "/notes/engineering/network-engineering/040-1DDoS攻击分布式拒绝服务攻击"
+            },
+            {
+              "text": "2SQL注入",
+              "link": "/notes/engineering/network-engineering/041-2SQL注入"
+            },
+            {
+              "text": "3跨站脚本攻击XSS",
+              "link": "/notes/engineering/network-engineering/042-3跨站脚本攻击XSS"
+            },
+            {
+              "text": "4钓鱼攻击",
+              "link": "/notes/engineering/network-engineering/043-4钓鱼攻击"
+            },
+            {
+              "text": "5中间人攻击MitM",
+              "link": "/notes/engineering/network-engineering/044-5中间人攻击MitM"
+            },
+            {
+              "text": "6密码攻击",
+              "link": "/notes/engineering/network-engineering/045-6密码攻击"
+            },
+            {
+              "text": "7零日攻击",
+              "link": "/notes/engineering/network-engineering/046-7零日攻击"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/engineering/software-engineering/": [
+    {
+      "text": "软件工程",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/engineering/software-engineering/"
+        },
+        {
+          "text": "1. 设计模式概述",
+          "link": "/notes/engineering/software-engineering/001-1 设计模式概述"
+        },
+        {
+          "text": "2. 设计模式的分类",
+          "link": "/notes/engineering/software-engineering/002-2 设计模式的分类"
+        },
+        {
+          "text": "3. 面向对象设计原则",
+          "link": "/notes/engineering/software-engineering/003-3 面向对象设计原则"
+        },
+        {
+          "text": "4. 创建型模式详解",
+          "link": "/notes/engineering/software-engineering/004-4 创建型模式详解"
+        },
+        {
+          "text": "5. 结构型模式详解",
+          "link": "/notes/engineering/software-engineering/005-5 结构型模式详解"
+        },
+        {
+          "text": "6. 行为型模式详解",
+          "link": "/notes/engineering/software-engineering/006-6 行为型模式详解"
+        },
+        {
+          "text": "7. 设计模式的应用",
+          "link": "/notes/engineering/software-engineering/007-7 设计模式的应用"
+        },
+        {
+          "text": "8. 设计模式的总结与展望",
+          "link": "/notes/engineering/software-engineering/008-8 设计模式的总结与展望"
+        },
+        {
+          "text": "其他内容",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "什么是设计模式",
+              "link": "/notes/engineering/software-engineering/002-什么是设计模式"
+            },
+            {
+              "text": "设计模式的起源设计模式可复用面向对象软件的基础",
+              "link": "/notes/engineering/software-engineering/003-设计模式的起源设计模式可复用面向对象软件的基础"
+            },
+            {
+              "text": "设计模式的作用与意义",
+              "link": "/notes/engineering/software-engineering/004-设计模式的作用与意义"
+            },
+            {
+              "text": "21 创建型模式Creational Patterns",
+              "link": "/notes/engineering/software-engineering/006-21 创建型模式Creational Patterns"
+            },
+            {
+              "text": "22 结构型模式Structural Patterns",
+              "link": "/notes/engineering/software-engineering/007-22 结构型模式Structural Patterns"
+            },
+            {
+              "text": "23 行为型模式Behavioral Patterns",
+              "link": "/notes/engineering/software-engineering/008-23 行为型模式Behavioral Patterns"
+            },
+            {
+              "text": "单一职责原则Single Responsibility Principle SRP",
+              "link": "/notes/engineering/software-engineering/010-单一职责原则Single Responsibility Principle SRP"
+            },
+            {
+              "text": "开闭原则OpenClosed Principle OCP",
+              "link": "/notes/engineering/software-engineering/011-开闭原则OpenClosed Principle OCP"
+            },
+            {
+              "text": "里氏替换原则Liskov Substitution Principle LSP",
+              "link": "/notes/engineering/software-engineering/012-里氏替换原则Liskov Substitution Principle LSP"
+            },
+            {
+              "text": "接口隔离原则Interface Segregation Principle ISP",
+              "link": "/notes/engineering/software-engineering/013-接口隔离原则Interface Segregation Principle ISP"
+            },
+            {
+              "text": "依赖倒置原则Dependency Inversion Principle DIP",
+              "link": "/notes/engineering/software-engineering/014-依赖倒置原则Dependency Inversion Principle DIP"
+            },
+            {
+              "text": "合成复用原则Composite Reuse Principle CRP",
+              "link": "/notes/engineering/software-engineering/015-合成复用原则Composite Reuse Principle CRP"
+            },
+            {
+              "text": "迪米特法则Law of Demeter LoD",
+              "link": "/notes/engineering/software-engineering/016-迪米特法则Law of Demeter LoD"
+            },
+            {
+              "text": "41 单例模式",
+              "link": "/notes/engineering/software-engineering/018-41 单例模式"
+            },
+            {
+              "text": "42 工厂方法模式",
+              "link": "/notes/engineering/software-engineering/019-42 工厂方法模式"
+            },
+            {
+              "text": "43 抽象工厂模式",
+              "link": "/notes/engineering/software-engineering/020-43 抽象工厂模式"
+            },
+            {
+              "text": "44 建造者模式",
+              "link": "/notes/engineering/software-engineering/021-44 建造者模式"
+            },
+            {
+              "text": "45 原型模式",
+              "link": "/notes/engineering/software-engineering/022-45 原型模式"
+            },
+            {
+              "text": "51 适配器模式",
+              "link": "/notes/engineering/software-engineering/024-51 适配器模式"
+            },
+            {
+              "text": "52 装饰器模式",
+              "link": "/notes/engineering/software-engineering/025-52 装饰器模式"
+            },
+            {
+              "text": "53 代理模式",
+              "link": "/notes/engineering/software-engineering/026-53 代理模式"
+            },
+            {
+              "text": "54 外观模式",
+              "link": "/notes/engineering/software-engineering/027-54 外观模式"
+            },
+            {
+              "text": "55 桥接模式",
+              "link": "/notes/engineering/software-engineering/028-55 桥接模式"
+            },
+            {
+              "text": "56 组合模式",
+              "link": "/notes/engineering/software-engineering/029-56 组合模式"
+            },
+            {
+              "text": "57 享元模式",
+              "link": "/notes/engineering/software-engineering/030-57 享元模式"
+            },
+            {
+              "text": "61 策略模式",
+              "link": "/notes/engineering/software-engineering/032-61 策略模式"
+            },
+            {
+              "text": "62 模板方法模式",
+              "link": "/notes/engineering/software-engineering/033-62 模板方法模式"
+            },
+            {
+              "text": "63 观察者模式",
+              "link": "/notes/engineering/software-engineering/034-63 观察者模式"
+            },
+            {
+              "text": "64 状态模式",
+              "link": "/notes/engineering/software-engineering/035-64 状态模式"
+            },
+            {
+              "text": "65 责任链模式",
+              "link": "/notes/engineering/software-engineering/036-65 责任链模式"
+            },
+            {
+              "text": "66 命令模式",
+              "link": "/notes/engineering/software-engineering/037-66 命令模式"
+            },
+            {
+              "text": "67 迭代器模式",
+              "link": "/notes/engineering/software-engineering/038-67 迭代器模式"
+            },
+            {
+              "text": "68 中介者模式",
+              "link": "/notes/engineering/software-engineering/039-68 中介者模式"
+            },
+            {
+              "text": "69 备忘录模式",
+              "link": "/notes/engineering/software-engineering/040-69 备忘录模式"
+            },
+            {
+              "text": "610 解释器模式",
+              "link": "/notes/engineering/software-engineering/041-610 解释器模式"
+            },
+            {
+              "text": "611 访问者模式",
+              "link": "/notes/engineering/software-engineering/042-611 访问者模式"
+            },
+            {
+              "text": "设计模式在实际项目中的应用",
+              "link": "/notes/engineering/software-engineering/044-设计模式在实际项目中的应用"
+            },
+            {
+              "text": "设计模式的选择与权衡",
+              "link": "/notes/engineering/software-engineering/045-设计模式的选择与权衡"
+            },
+            {
+              "text": "设计模式的误用与注意事项",
+              "link": "/notes/engineering/software-engineering/046-设计模式的误用与注意事项"
+            },
+            {
+              "text": "设计模式的学习方法",
+              "link": "/notes/engineering/software-engineering/048-设计模式的学习方法"
+            },
+            {
+              "text": "设计模式的局限性",
+              "link": "/notes/engineering/software-engineering/049-设计模式的局限性"
+            },
+            {
+              "text": "新兴设计模式与趋势如反应式编程中的设计模式",
+              "link": "/notes/engineering/software-engineering/050-新兴设计模式与趋势如反应式编程中的设计模式"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/math/linear-algebra/": [
+    {
+      "text": "线性代数",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/math/linear-algebra/"
+        },
+        {
+          "text": "第一章 矩阵及其初等变换",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§1.1 矩阵及其运算",
+              "link": "/notes/math/linear-algebra/002-11 矩阵及其运算"
+            },
+            {
+              "text": "§1.2 高斯消元法与矩阵的初等变换",
+              "link": "/notes/math/linear-algebra/003-12 高斯消元法与矩阵的初等变换"
+            },
+            {
+              "text": "§1.3 逆矩阵",
+              "link": "/notes/math/linear-algebra/004-13 逆矩阵"
+            },
+            {
+              "text": "§1.4 分块矩阵",
+              "link": "/notes/math/linear-algebra/005-14 分块矩阵"
+            }
+          ]
+        },
+        {
+          "text": "第二章 行列式",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§2.1 n阶行列式的定义",
+              "link": "/notes/math/linear-algebra/007-21 n阶行列式的定义"
+            },
+            {
+              "text": "§2.2 行列式的性质与计算",
+              "link": "/notes/math/linear-algebra/008-22 行列式的性质与计算"
+            },
+            {
+              "text": "§2.3 拉普拉斯展开定理",
+              "link": "/notes/math/linear-algebra/009-23 拉普拉斯展开定理"
+            },
+            {
+              "text": "§2.4 克拉默法则",
+              "link": "/notes/math/linear-algebra/010-24 克拉默法则"
+            },
+            {
+              "text": "§2.5 矩阵的秩",
+              "link": "/notes/math/linear-algebra/011-25 矩阵的秩"
+            }
+          ]
+        },
+        {
+          "text": "第三章 几何空间",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§3.1 空间直角坐标系与向量",
+              "link": "/notes/math/linear-algebra/013-31 空间直角坐标系与向量"
+            },
+            {
+              "text": "§3.2 向量乘法",
+              "link": "/notes/math/linear-algebra/014-32 向量乘法"
+            },
+            {
+              "text": "§3.3 平面",
+              "link": "/notes/math/linear-algebra/015-33 平面"
+            },
+            {
+              "text": "§3.4 空间直线",
+              "link": "/notes/math/linear-algebra/016-34 空间直线"
+            }
+          ]
+        },
+        {
+          "text": "第四章 n维向量空间",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§4.1 n维向量空间的概念",
+              "link": "/notes/math/linear-algebra/018-41 n维向量空间的概念"
+            },
+            {
+              "text": "§4.2 向量组的线性相关性",
+              "link": "/notes/math/linear-algebra/019-42 向量组的线性相关性"
+            },
+            {
+              "text": "§4.3 向量组的秩与极大无关组",
+              "link": "/notes/math/linear-algebra/020-43 向量组的秩与极大无关组"
+            },
+            {
+              "text": "§4.4 线性方程组解的结构",
+              "link": "/notes/math/linear-algebra/021-44 线性方程组解的结构"
+            }
+          ]
+        },
+        {
+          "text": "第五章 特征值与特征向量",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§5.1 特征值与特征向量的概念与计算",
+              "link": "/notes/math/linear-algebra/023-51 特征值与特征向量的概念与计算"
+            },
+            {
+              "text": "§5.2 矩阵的相似对角化",
+              "link": "/notes/math/linear-algebra/024-52 矩阵的相似对角化"
+            },
+            {
+              "text": "§5.3 n维向量空间的正交性",
+              "link": "/notes/math/linear-algebra/025-53 n维向量空间的正交性"
+            },
+            {
+              "text": "§5.4 实对称矩阵的相似对角化",
+              "link": "/notes/math/linear-algebra/026-54 实对称矩阵的相似对角化"
+            }
+          ]
+        },
+        {
+          "text": "第六章 二次型与二次曲面",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§6.1 实二次型及其标准形",
+              "link": "/notes/math/linear-algebra/028-61 实二次型及其标准形"
+            },
+            {
+              "text": "§6.2 正定二次型",
+              "link": "/notes/math/linear-algebra/029-62 正定二次型"
+            },
+            {
+              "text": "§6.3 曲面与空间曲线",
+              "link": "/notes/math/linear-algebra/030-63 曲面与空间曲线"
+            },
+            {
+              "text": "§6.4 二次曲面",
+              "link": "/notes/math/linear-algebra/031-64 二次曲面"
+            }
+          ]
+        },
+        {
+          "text": "第七章 线性空间与线性变换",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "§7.1 线性空间的概念",
+              "link": "/notes/math/linear-algebra/033-71 线性空间的概念"
+            },
+            {
+              "text": "§7.2 线性空间的基、维数与坐标",
+              "link": "/notes/math/linear-algebra/034-72 线性空间的基维数与坐标"
+            },
+            {
+              "text": "§7.3 欧氏空间",
+              "link": "/notes/math/linear-algebra/035-73 欧氏空间"
+            },
+            {
+              "text": "§7.4 线性变换",
+              "link": "/notes/math/linear-algebra/036-74 线性变换"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/notes/framework/vue/": [
+    {
+      "text": "Vue",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/framework/vue/"
+        },
+        {
+          "text": "代码原理示范",
+          "link": "/notes/framework/vue/001-代码原理示范"
+        },
+        {
+          "text": "HTML演示",
+          "link": "/notes/framework/vue/002-HTML演示"
+        }
+      ]
+    }
+  ],
+  "/notes/interview/qa/": [
+    {
+      "text": "问答题",
+      "items": [
+        {
+          "text": "课程概览",
+          "link": "/notes/interview/qa/"
+        },
+        {
+          "text": "自我介绍",
+          "link": "/notes/interview/qa/001-自我介绍"
+        },
+        {
+          "text": "问题回顾",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "前后端分离开发和传统模式开发有什么区别?",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 架构模式",
+                  "link": "/notes/interview/qa/004-1 架构模式"
+                },
+                {
+                  "text": "2. 职责划分",
+                  "link": "/notes/interview/qa/005-2 职责划分"
+                },
+                {
+                  "text": "3. 开发与部署",
+                  "link": "/notes/interview/qa/006-3 开发与部署"
+                },
+                {
+                  "text": "4. 技术栈",
+                  "link": "/notes/interview/qa/007-4 技术栈"
+                },
+                {
+                  "text": "5. 性能与体验",
+                  "link": "/notes/interview/qa/008-5 性能与体验"
+                },
+                {
+                  "text": "6. 适用场景",
+                  "link": "/notes/interview/qa/009-6 适用场景"
+                },
+                {
+                  "text": "总结对比表：",
+                  "link": "/notes/interview/qa/010-总结对比表"
+                }
+              ]
+            },
+            {
+              "text": "redis和本地缓存的区别?",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 部署位置",
+                  "link": "/notes/interview/qa/012-1 部署位置"
+                },
+                {
+                  "text": "2. 访问速度",
+                  "link": "/notes/interview/qa/013-2 访问速度"
+                },
+                {
+                  "text": "3. 内存空间",
+                  "link": "/notes/interview/qa/014-3 内存空间"
+                },
+                {
+                  "text": "4. 数据一致性",
+                  "link": "/notes/interview/qa/015-4 数据一致性"
+                },
+                {
+                  "text": "5. 高可用与持久化",
+                  "link": "/notes/interview/qa/016-5 高可用与持久化"
+                },
+                {
+                  "text": "6. 功能丰富度",
+                  "link": "/notes/interview/qa/017-6 功能丰富度"
+                },
+                {
+                  "text": "7. 适用场景",
+                  "link": "/notes/interview/qa/018-7 适用场景"
+                },
+                {
+                  "text": "8. 典型代表",
+                  "link": "/notes/interview/qa/019-8 典型代表"
+                },
+                {
+                  "text": "补充：混合使用",
+                  "link": "/notes/interview/qa/020-补充混合使用"
+                }
+              ]
+            },
+            {
+              "text": "sql数据库与nosql数据库的区别?",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 数据模型",
+                  "link": "/notes/interview/qa/022-1 数据模型"
+                },
+                {
+                  "text": "2. 扩展方式",
+                  "link": "/notes/interview/qa/023-2 扩展方式"
+                },
+                {
+                  "text": "3. 事务与 ACID",
+                  "link": "/notes/interview/qa/024-3 事务与 ACID"
+                },
+                {
+                  "text": "4. 查询语言",
+                  "link": "/notes/interview/qa/025-4 查询语言"
+                },
+                {
+                  "text": "5. 适用场景",
+                  "link": "/notes/interview/qa/026-5 适用场景"
+                },
+                {
+                  "text": "6. 典型代表",
+                  "link": "/notes/interview/qa/027-6 典型代表"
+                },
+                {
+                  "text": "7. 一致性模型",
+                  "link": "/notes/interview/qa/028-7 一致性模型"
+                },
+                {
+                  "text": "总结对比表",
+                  "link": "/notes/interview/qa/029-总结对比表"
+                },
+                {
+                  "text": "如何选择？",
+                  "link": "/notes/interview/qa/030-如何选择"
+                }
+              ]
+            },
+            {
+              "text": "https/http的区别?,如何保证https的安全",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "一、HTTP 与 HTTPS 的核心区别",
+                  "link": "/notes/interview/qa/032-一HTTP 与 HTTPS 的核心区别"
+                },
+                {
+                  "text": "二、HTTPS 如何保证安全？",
+                  "link": "/notes/interview/qa/033-二HTTPS 如何保证安全"
+                },
+                {
+                  "text": "三、补充说明",
+                  "link": "/notes/interview/qa/034-三补充说明"
+                },
+                {
+                  "text": "总结",
+                  "link": "/notes/interview/qa/035-总结"
+                }
+              ]
+            },
+            {
+              "text": "Java内存模型?",
+              "link": "/notes/interview/qa/036-Java内存模型"
+            },
+            {
+              "text": "Java内存回收机制?",
+              "link": "/notes/interview/qa/037-Java内存回收机制"
+            },
+            {
+              "text": "Java中hashmap底层是如何实现的?",
+              "link": "/notes/interview/qa/038-Java中hashmap底层是如何实现的"
+            },
+            {
+              "text": "操作系统虚存和实存区别?",
+              "link": "/notes/interview/qa/039-操作系统虚存和实存区别"
+            },
+            {
+              "text": "android开发中的activities生命周期?",
+              "link": "/notes/interview/qa/040-android开发中的activities生命周期"
+            },
+            {
+              "text": "android开发中的handler机制?",
+              "link": "/notes/interview/qa/041-android开发中的handler机制"
+            },
+            {
+              "text": "http缓存机制?",
+              "link": "/notes/interview/qa/042-http缓存机制"
+            },
+            {
+              "text": "https中单向认证和双向认证的区别?",
+              "link": "/notes/interview/qa/043-https中单向认证和双向认证的区别"
+            },
+            {
+              "text": "前端页面开发中性能?",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "一、网络加载优化",
+                  "link": "/notes/interview/qa/045-一网络加载优化"
+                },
+                {
+                  "text": "二、渲染性能优化",
+                  "link": "/notes/interview/qa/046-二渲染性能优化"
+                },
+                {
+                  "text": "三、JavaScript 执行优化",
+                  "link": "/notes/interview/qa/047-三JavaScript 执行优化"
+                },
+                {
+                  "text": "四、框架与工具链优化（以 React/Vue 为例）",
+                  "link": "/notes/interview/qa/048-四框架与工具链优化以 ReactVue 为例"
+                },
+                {
+                  "text": "五、用户体验优化（UX &amp; 感知性能）",
+                  "link": "/notes/interview/qa/049-五用户体验优化UX  感知性能"
+                },
+                {
+                  "text": "六、监控与度量",
+                  "link": "/notes/interview/qa/050-六监控与度量"
+                },
+                {
+                  "text": "七、移动端专项优化",
+                  "link": "/notes/interview/qa/051-七移动端专项优化"
+                },
+                {
+                  "text": "八、PWA 与离线体验",
+                  "link": "/notes/interview/qa/052-八PWA 与离线体验"
+                },
+                {
+                  "text": "九、安全与性能兼顾",
+                  "link": "/notes/interview/qa/053-九安全与性能兼顾"
+                }
+              ]
+            },
+            {
+              "text": "客户端渲染OCR和服务端渲染SSR的区别?",
+              "link": "/notes/interview/qa/054-客户端渲染OCR和服务端渲染SSR的区别"
+            },
+            {
+              "text": "前端评价指标",
+              "link": "/notes/interview/qa/055-前端评价指标"
+            },
+            {
+              "text": "RESTFUL API设计",
+              "link": "/notes/interview/qa/056-RESTFUL API设计"
+            },
+            {
+              "text": "TCP,UDP,HTTP协议",
+              "link": "/notes/interview/qa/057-TCPUDPHTTP协议"
+            },
+            {
+              "text": "node.js 在 VUE3的作用",
+              "link": "/notes/interview/qa/058-nodejs 在 VUE3的作用"
+            },
+            {
+              "text": "WEB应用攻击的方式",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 注入类攻击（Injection Attacks）",
+                  "link": "/notes/interview/qa/060-1 注入类攻击Injection Attacks"
+                },
+                {
+                  "text": "2. 跨站脚本攻击（Cross-Site Scripting, XSS）",
+                  "link": "/notes/interview/qa/061-2 跨站脚本攻击Cross-Site Scripting XSS"
+                },
+                {
+                  "text": "3. 跨站请求伪造（Cross-Site Request Forgery, CSRF）",
+                  "link": "/notes/interview/qa/062-3 跨站请求伪造Cross-Site Request Forgery CSRF"
+                },
+                {
+                  "text": "4. 文件上传漏洞",
+                  "link": "/notes/interview/qa/063-4 文件上传漏洞"
+                },
+                {
+                  "text": "5. 服务器端请求伪造（Server-Side Request Forgery, SSRF）",
+                  "link": "/notes/interview/qa/064-5 服务器端请求伪造Server-Side Request Forgery SSRF"
+                },
+                {
+                  "text": "6. 不安全的反序列化（Insecure Deserialization）",
+                  "link": "/notes/interview/qa/065-6 不安全的反序列化Insecure Deserialization"
+                },
+                {
+                  "text": "7. 安全配置错误（Security Misconfiguration）",
+                  "link": "/notes/interview/qa/066-7 安全配置错误Security Misconfiguration"
+                },
+                {
+                  "text": "8. 敏感数据泄露（Sensitive Data Exposure）",
+                  "link": "/notes/interview/qa/067-8 敏感数据泄露Sensitive Data Exposure"
+                },
+                {
+                  "text": "9. 访问控制缺陷（Broken Access Control）",
+                  "link": "/notes/interview/qa/068-9 访问控制缺陷Broken Access Control"
+                },
+                {
+                  "text": "10. 其他常见攻击",
+                  "link": "/notes/interview/qa/069-10 其他常见攻击"
+                }
+              ]
+            },
+            {
+              "text": "跨域的定义和解决方式",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "🔑 一、跨域（CORS）的本质",
+                  "link": "/notes/interview/qa/071-一跨域CORS的本质"
+                },
+                {
+                  "text": "🔄 二、Nginx 反向代理为何能“绕过”跨域？",
+                  "link": "/notes/interview/qa/072-二Nginx 反向代理为何能绕过跨域"
+                },
+                {
+                  "text": "🌐 三、后端看到的 Origin 是什么？",
+                  "link": "/notes/interview/qa/073-三后端看到的 Origin 是什么"
+                },
+                {
+                  "text": "🔒 四、关于端口与访问控制的澄清",
+                  "link": "/notes/interview/qa/074-四关于端口与访问控制的澄清"
+                },
+                {
+                  "text": "🛡️ 五、安全提醒：CORS ≠ 安全防护！",
+                  "link": "/notes/interview/qa/075-五安全提醒CORS  安全防护"
+                },
+                {
+                  "text": "✅ 最终建议（生产环境标准架构）",
+                  "link": "/notes/interview/qa/076-最终建议生产环境标准架构"
+                }
+              ]
+            },
+            {
+              "text": "哈夫曼编码压缩和实际压缩软件的区别",
+              "link": "/notes/interview/qa/077-哈夫曼编码压缩和实际压缩软件的区别"
+            },
+            {
+              "text": "有基于UDP的HTTP协议吗?",
+              "link": "/notes/interview/qa/078-有基于UDP的HTTP协议吗"
+            },
+            {
+              "text": "TCP三次握手和四次挥手",
+              "link": "/notes/interview/qa/079-TCP三次握手和四次挥手"
+            },
+            {
+              "text": "HTTP1.0、HTTP1.1、HTTP2.0、HTTP3.0的发展",
+              "link": "/notes/interview/qa/080-HTTP10HTTP11HTTP20HTTP30的发展"
+            },
+            {
+              "text": "Cookie和Session的区别,以及与其他token的性能差异",
+              "link": "/notes/interview/qa/081-Cookie和Session的区别以及与其他token的性能差异"
+            },
+            {
+              "text": "函数高频率调用的性能优化时间和空间上",
+              "link": "/notes/interview/qa/082-函数高频率调用的性能优化时间和空间上"
+            },
+            {
+              "text": "SSL/TLS协议?",
+              "link": "/notes/interview/qa/083-SSLTLS协议"
+            },
+            {
+              "text": "前后端项目如何进行压力测试?",
+              "link": "/notes/interview/qa/084-前后端项目如何进行压力测试"
+            },
+            {
+              "text": "哈希Map冲突怎么办?二次映射冲突了怎么办?",
+              "link": "/notes/interview/qa/085-哈希Map冲突怎么办二次映射冲突了怎么办"
+            },
+            {
+              "text": "浏览器支持TypeScript吗?TypeScript如何转为JS",
+              "link": "/notes/interview/qa/086-浏览器支持TypeScript吗TypeScript如何转为JS"
+            },
+            {
+              "text": "有什么算法可以避免进程死锁",
+              "link": "/notes/interview/qa/087-有什么算法可以避免进程死锁"
+            },
+            {
+              "text": "写回操作整体流程",
+              "link": "/notes/interview/qa/088-写回操作整体流程"
+            },
+            {
+              "text": "文件系统关键要素",
+              "link": "/notes/interview/qa/089-文件系统关键要素"
+            },
+            {
+              "text": "负载均衡的策略有什么,当一个代理服务器发现后端节点崩溃会做什么事情",
+              "link": "/notes/interview/qa/090-负载均衡的策略有什么当一个代理服务器发现后端节点崩溃会做什么事情"
+            },
+            {
+              "text": "高性能后端程序",
+              "link": "/notes/interview/qa/091-高性能后端程序"
+            },
+            {
+              "text": "Js事件循环机制",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "一、为什么需要事件循环？",
+                  "link": "/notes/interview/qa/093-一为什么需要事件循环"
+                },
+                {
+                  "text": "二、核心组成部分",
+                  "link": "/notes/interview/qa/094-二核心组成部分"
+                },
+                {
+                  "text": "三、执行流程（以浏览器为例）",
+                  "link": "/notes/interview/qa/095-三执行流程以浏览器为例"
+                },
+                {
+                  "text": "四、宏任务 vs 微任务 对比",
+                  "link": "/notes/interview/qa/096-四宏任务 vs 微任务 对比"
+                },
+                {
+                  "text": "五、Node.js 中的事件循环（补充）",
+                  "link": "/notes/interview/qa/097-五Nodejs 中的事件循环补充"
+                },
+                {
+                  "text": "六、常见面试题解析",
+                  "link": "/notes/interview/qa/098-六常见面试题解析"
+                },
+                {
+                  "text": "七、总结",
+                  "link": "/notes/interview/qa/099-七总结"
+                },
+                {
+                  "text": "附：可视化理解",
+                  "link": "/notes/interview/qa/100-附可视化理解"
+                }
+              ]
+            },
+            {
+              "text": "GC算法",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "一、基础 GC 算法",
+                  "link": "/notes/interview/qa/102-一基础 GC 算法"
+                },
+                {
+                  "text": "二、高级/现代 GC 算法",
+                  "link": "/notes/interview/qa/103-二高级现代 GC 算法"
+                },
+                {
+                  "text": "三、各语言主流 GC 算法对比",
+                  "link": "/notes/interview/qa/104-三各语言主流 GC 算法对比"
+                },
+                {
+                  "text": "四、GC 算法选择考量因素",
+                  "link": "/notes/interview/qa/105-四GC 算法选择考量因素"
+                }
+              ]
+            },
+            {
+              "text": "如何应对频繁GC?",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "2. Go",
+                  "link": "/notes/interview/qa/107-2 Go"
+                },
+                {
+                  "text": "3. C#",
+                  "link": "/notes/interview/qa/108-3 C"
+                },
+                {
+                  "text": "4. Python",
+                  "link": "/notes/interview/qa/109-4 Python"
+                },
+                {
+                  "text": "5. JavaScript (Node.js / 浏览器)",
+                  "link": "/notes/interview/qa/110-5 JavaScript Nodejs  浏览器"
+                },
+                {
+                  "text": "通用原则（跨语言）",
+                  "link": "/notes/interview/qa/111-通用原则跨语言"
+                },
+                {
+                  "text": "总结",
+                  "link": "/notes/interview/qa/112-总结"
+                }
+              ]
+            },
+            {
+              "text": "MySql索引失效场景以及解决措施",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "一、索引失效的常见场景",
+                  "link": "/notes/interview/qa/114-一索引失效的常见场景"
+                },
+                {
+                  "text": "二、通用优化建议",
+                  "link": "/notes/interview/qa/115-二通用优化建议"
+                },
+                {
+                  "text": "三、验证索引是否生效",
+                  "link": "/notes/interview/qa/116-三验证索引是否生效"
+                },
+                {
+                  "text": "四、补充说明",
+                  "link": "/notes/interview/qa/117-四补充说明"
+                },
+                {
+                  "text": "总结",
+                  "link": "/notes/interview/qa/118-总结"
+                }
+              ]
+            },
+            {
+              "text": "Nginx日志,如何持续查看",
+              "link": "/notes/interview/qa/119-Nginx日志如何持续查看"
+            },
+            {
+              "text": "浏览器中键入一个URL,到页面显示,发生了什么?",
+              "link": "/notes/interview/qa/120-浏览器中键入一个URL到页面显示发生了什么"
+            },
+            {
+              "text": "浏览器的进程有哪些,它们之间是如何通信的?",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "一、主要进程类型",
+                  "link": "/notes/interview/qa/122-一主要进程类型"
+                },
+                {
+                  "text": "二、进程间通信（IPC）机制",
+                  "link": "/notes/interview/qa/123-二进程间通信IPC机制"
+                },
+                {
+                  "text": "三、示例：打开一个网页时的通信流程",
+                  "link": "/notes/interview/qa/124-三示例打开一个网页时的通信流程"
+                }
+              ]
+            },
+            {
+              "text": "网络进程如何与主线程通信",
+              "link": "/notes/interview/qa/125-网络进程如何与主线程通信"
+            },
+            {
+              "text": "自定义Promise.all()，Promise.race(),Promise.allSettled(),Promise.any(),Promise.finally()",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 自定义 Promise.all()",
+                  "link": "/notes/interview/qa/127-1 自定义 Promiseall"
+                },
+                {
+                  "text": "2. 自定义 Promise.race()",
+                  "link": "/notes/interview/qa/128-2 自定义 Promiserace"
+                },
+                {
+                  "text": "3. 自定义 Promise.allSettled()",
+                  "link": "/notes/interview/qa/129-3 自定义 PromiseallSettled"
+                },
+                {
+                  "text": "4. 自定义 Promise.any()",
+                  "link": "/notes/interview/qa/130-4 自定义 Promiseany"
+                },
+                {
+                  "text": "5. 自定义 Promise.prototype.finally()",
+                  "link": "/notes/interview/qa/131-5 自定义 Promiseprototypefinally"
+                },
+                {
+                  "text": "使用示例",
+                  "link": "/notes/interview/qa/132-使用示例"
+                }
+              ]
+            },
+            {
+              "text": "html语义化标签，有哪些，分别有什么作用",
+              "link": "/notes/interview/qa/133-html语义化标签有哪些分别有什么作用"
+            },
+            {
+              "text": "子元素absoulte，父元素也是absoulte，那么子元素是相对于布局",
+              "link": "/notes/interview/qa/134-子元素absoulte父元素也是absoulte那么子元素是相对于布局"
+            },
+            {
+              "text": "ESMODULE与COMMONJS的区别",
+              "link": "/notes/interview/qa/135-ESMODULE与COMMONJS的区别"
+            },
+            {
+              "text": "import A from B 是拷贝还是引用",
+              "link": "/notes/interview/qa/136-import A from B 是拷贝还是引用"
+            },
+            {
+              "text": "响应式考察",
+              "link": "/notes/interview/qa/137-响应式考察"
+            },
+            {
+              "text": "浏览器中的事件循环与Node中的事件循环有什么区别",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 规范与实现基础不同",
+                  "link": "/notes/interview/qa/139-1 规范与实现基础不同"
+                },
+                {
+                  "text": "2. 事件循环的结构",
+                  "link": "/notes/interview/qa/140-2 事件循环的结构"
+                },
+                {
+                  "text": "3. 任务类型与执行顺序",
+                  "link": "/notes/interview/qa/141-3 任务类型与执行顺序"
+                },
+                {
+                  "text": "4. setImmediate 的支持",
+                  "link": "/notes/interview/qa/142-4 setImmediate 的支持"
+                },
+                {
+                  "text": "5. setTimeout(fn, 0) 与 setImmediate 的执行顺序",
+                  "link": "/notes/interview/qa/143-5 setTimeoutfn 0 与 setImmediate 的执行顺序"
+                },
+                {
+                  "text": "6. 与 UI 渲染的交互",
+                  "link": "/notes/interview/qa/144-6 与 UI 渲染的交互"
+                },
+                {
+                  "text": "7. 多线程与多事件循环",
+                  "link": "/notes/interview/qa/145-7 多线程与多事件循环"
+                },
+                {
+                  "text": "8. 实际开发影响",
+                  "link": "/notes/interview/qa/146-8 实际开发影响"
+                }
+              ]
+            },
+            {
+              "text": "JS中的作用域与函数闭包域,还有变量函数提升",
+              "link": "/notes/interview/qa/147-JS中的作用域与函数闭包域还有变量函数提升"
+            },
+            {
+              "text": "reactive与ref的区别",
+              "link": "/notes/interview/qa/148-reactive与ref的区别"
+            },
+            {
+              "text": "VUE3与VUE2的区别",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 响应式系统重构",
+                  "link": "/notes/interview/qa/150-1 响应式系统重构"
+                },
+                {
+                  "text": "2. Composition API（组合式 API）",
+                  "link": "/notes/interview/qa/151-2 Composition API组合式 API"
+                },
+                {
+                  "text": "3. 性能优化",
+                  "link": "/notes/interview/qa/152-3 性能优化"
+                },
+                {
+                  "text": "4. TypeScript 支持",
+                  "link": "/notes/interview/qa/153-4 TypeScript 支持"
+                },
+                {
+                  "text": "5. Fragment、Teleport、Suspense 等新特性",
+                  "link": "/notes/interview/qa/154-5 FragmentTeleportSuspense 等新特性"
+                },
+                {
+                  "text": "6. 自定义渲染器（Custom Renderer）",
+                  "link": "/notes/interview/qa/155-6 自定义渲染器Custom Renderer"
+                },
+                {
+                  "text": "7. 生命周期钩子变化",
+                  "link": "/notes/interview/qa/156-7 生命周期钩子变化"
+                },
+                {
+                  "text": "8. 全局 API 变更",
+                  "link": "/notes/interview/qa/157-8 全局 API 变更"
+                },
+                {
+                  "text": "9. 移除或更改的特性",
+                  "link": "/notes/interview/qa/158-9 移除或更改的特性"
+                },
+                {
+                  "text": "10. 构建与工具链",
+                  "link": "/notes/interview/qa/159-10 构建与工具链"
+                },
+                {
+                  "text": "总结",
+                  "link": "/notes/interview/qa/160-总结"
+                }
+              ]
+            },
+            {
+              "text": "VUE3为什么要使用Proxy与reflect",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. Proxy 能拦截更多操作，覆盖更全面",
+                  "link": "/notes/interview/qa/162-1 Proxy 能拦截更多操作覆盖更全面"
+                },
+                {
+                  "text": "2. 性能更优：懒递归（Lazy Reactive）",
+                  "link": "/notes/interview/qa/163-2 性能更优懒递归Lazy Reactive"
+                },
+                {
+                  "text": "3. Reflect 保证行为一致性",
+                  "link": "/notes/interview/qa/164-3 Reflect 保证行为一致性"
+                },
+                {
+                  "text": "4. 更好的 TypeScript 支持",
+                  "link": "/notes/interview/qa/165-4 更好的 TypeScript 支持"
+                },
+                {
+                  "text": "总结",
+                  "link": "/notes/interview/qa/166-总结"
+                }
+              ]
+            },
+            {
+              "text": "VUE3子组件与父组件的通信方式",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 父 → 子：Props",
+                  "link": "/notes/interview/qa/168-1 父  子Props"
+                },
+                {
+                  "text": "2. 子 → 父：自定义事件（emit）",
+                  "link": "/notes/interview/qa/169-2 子  父自定义事件emit"
+                },
+                {
+                  "text": "3. 父 ↔ 子：v-model（双向绑定）",
+                  "link": "/notes/interview/qa/170-3 父  子v-model双向绑定"
+                },
+                {
+                  "text": "4. 父组件访问子组件实例：ref + defineExpose",
+                  "link": "/notes/interview/qa/171-4 父组件访问子组件实例ref  defineExpose"
+                },
+                {
+                  "text": "5. 跨层级或复杂场景：依赖注入（provide / inject）",
+                  "link": "/notes/interview/qa/172-5 跨层级或复杂场景依赖注入provide  inject"
+                },
+                {
+                  "text": "6. 其他方式（非父子专属，但可用于通信）",
+                  "link": "/notes/interview/qa/173-6 其他方式非父子专属但可用于通信"
+                },
+                {
+                  "text": "总结建议：",
+                  "link": "/notes/interview/qa/174-总结建议"
+                }
+              ]
+            },
+            {
+              "text": "VUE3如何收集响应式变量的以来,以及如何触发更新",
+              "link": "/notes/interview/qa/175-VUE3如何收集响应式变量的以来以及如何触发更新"
+            },
+            {
+              "text": "设置一个遮罩层,中间镂空",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "✅ 方法一：使用一个遮罩层 + 一个镂空区域（推荐）",
+                  "link": "/notes/interview/qa/177-方法一使用一个遮罩层  一个镂空区域推荐"
+                },
+                {
+                  "text": "✅ 方法二：使用 clip-path（现代浏览器支持）",
+                  "link": "/notes/interview/qa/178-方法二使用 clip-path现代浏览器支持"
+                },
+                {
+                  "text": "📌 动态控制（JavaScript）",
+                  "link": "/notes/interview/qa/179-动态控制JavaScript"
+                }
+              ]
+            },
+            {
+              "text": "WeakMap,Map,Object的区别",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "1. 键的类型",
+                  "link": "/notes/interview/qa/181-1 键的类型"
+                },
+                {
+                  "text": "2. 可枚举性",
+                  "link": "/notes/interview/qa/182-2 可枚举性"
+                },
+                {
+                  "text": "3. 垃圾回收行为（关键区别）",
+                  "link": "/notes/interview/qa/183-3 垃圾回收行为关键区别"
+                },
+                {
+                  "text": "4. 性能与用途",
+                  "link": "/notes/interview/qa/184-4 性能与用途"
+                },
+                {
+                  "text": "示例对比",
+                  "link": "/notes/interview/qa/185-示例对比"
+                },
+                {
+                  "text": "总结选择建议：",
+                  "link": "/notes/interview/qa/186-总结选择建议"
+                }
+              ]
+            },
+            {
+              "text": "假如字符串'abc',数组空间100,如何设计hash算法",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "✅ 一、设计目标",
+                  "link": "/notes/interview/qa/188-一设计目标"
+                },
+                {
+                  "text": "✅ 二、关键设计要素",
+                  "link": "/notes/interview/qa/189-二关键设计要素"
+                },
+                {
+                  "text": "✅ 三、冲突处理（哈希表层面）",
+                  "link": "/notes/interview/qa/190-三冲突处理哈希表层面"
+                },
+                {
+                  "text": "✅ 四、实用建议（针对你的场景）",
+                  "link": "/notes/interview/qa/191-四实用建议针对你的场景"
+                },
+                {
+                  "text": "✅ 五、一句话总结",
+                  "link": "/notes/interview/qa/192-五一句话总结"
+                },
+                {
+                  "text": "✅ 补充：六、防止哈希值溢出（中间结果过大）",
+                  "link": "/notes/interview/qa/193-补充六防止哈希值溢出中间结果过大"
+                },
+                {
+                  "text": "🔧 微调原“取模时机”部分（第四点）",
+                  "link": "/notes/interview/qa/194-微调原取模时机部分第四点"
+                }
+              ]
+            },
+            {
+              "text": "JS变量提升,事件执行顺序代码考察",
+              "link": "/notes/interview/qa/195-JS变量提升事件执行顺序代码考察"
+            }
+          ]
+        },
+        {
+          "text": "笔试难题",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "如何判断一个数组是否是二叉搜索树的前序遍历,中序遍历,后序遍历结果？",
+              "link": "/notes/interview/qa/197-如何判断一个数组是否是二叉搜索树的前序遍历中序遍历后序遍历结果"
+            },
+            {
+              "text": "一个任意顺序的整数数组,两个人每个回合从中抽出一个数字,谁最后抽出的时候,剩余数组无重复且升序,谁就赢了,判断先手是否必胜",
+              "link": "/notes/interview/qa/198-一个任意顺序的整数数组两个人每个回合从中抽出一个数字谁最后抽出的时候剩余数组无重复且升序谁就赢了判断"
+            },
+            {
+              "text": "一个任意顺序的整数数组,支持剪切和粘贴,问如何在最少的操作次数内,将数组排序",
+              "link": "/notes/interview/qa/199-一个任意顺序的整数数组支持剪切和粘贴问如何在最少的操作次数内将数组排序"
+            },
+            {
+              "text": "输入一个数组,对于每一个元素求出比他大的最小好数,好数定义为一个数的二进制01个数相等,且不含前导0",
+              "link": "/notes/interview/qa/200-输入一个数组对于每一个元素求出比他大的最小好数好数定义为一个数的二进制01个数相等且不含前导0"
+            },
+            {
+              "text": "小明有一个房子,可以用来出租,每日租金m,同时也可以用来屯期货,会给出n天期货价格,然后买入和卖出不在同一天,每次买入和卖出都会花费元,问n天之后最大收益",
+              "link": "/notes/interview/qa/201-小明有一个房子可以用来出租每日租金m同时也可以用来屯期货会给出n天期货价格然后买入和卖出不在同一天每"
+            },
+            {
+              "text": "有一个停车场日志,按照时间顺序记录了每个车进入和离开的时间,但是进入记录可能会丢失,离开记录时绝对无误的,问停车场小容量是多少?输入例子[+1,-2,+3,-4,+5,-6,+7,-8,+9,-10],+表示进入,-表示离开",
+              "link": "/notes/interview/qa/202-有一个停车场日志按照时间顺序记录了每个车进入和离开的时间但是进入记录可能会丢失离开记录时绝对无误的问"
+            },
+            {
+              "text": "前端算法1",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "方法一",
+                  "link": "/notes/interview/qa/204-方法一"
+                },
+                {
+                  "text": "方法二",
+                  "link": "/notes/interview/qa/205-方法二"
+                },
+                {
+                  "text": "方法三",
+                  "link": "/notes/interview/qa/206-方法三"
+                }
+              ]
+            },
+            {
+              "text": "前端算法2",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "问题描述:多个数组求交集",
+                  "link": "/notes/interview/qa/208-问题描述多个数组求交集"
+                }
+              ]
+            },
+            {
+              "text": "前端算法3",
+              "link": "/notes/interview/qa/209-前端算法3"
+            },
+            {
+              "text": "前端算法4",
+              "link": "/notes/interview/qa/210-前端算法4"
+            },
+            {
+              "text": "前端算法5",
+              "link": "/notes/interview/qa/211-前端算法5"
+            },
+            {
+              "text": "字符串校验,通过利用数字标识后面紧跟着多少数量的字符来校验字符串是否合法,例如'5hello5world'",
+              "link": "/notes/interview/qa/212-字符串校验通过利用数字标识后面紧跟着多少数量的字符来校验字符串是否合法例如5hello5world"
+            },
+            {
+              "text": "在一维空间,给定m个工人的的坐标,同时给定n个哨塔的坐标,求每个哨塔的最小半径,使其能够覆盖到所有工人",
+              "link": "/notes/interview/qa/213-在一维空间给定m个工人的的坐标同时给定n个哨塔的坐标求每个哨塔的最小半径使其能够覆盖到所有工人"
+            },
+            {
+              "text": "模式匹配,给定S字符串以及模式串P,P例子如何'a(b,c(d,e))f'表示匹配'abf','acdf','acef'",
+              "link": "/notes/interview/qa/214-模式匹配给定S字符串以及模式串PP例子如何abcdef表示匹配abfacdfacef"
+            },
+            {
+              "text": "最小消除",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "问题定义",
+                  "link": "/notes/interview/qa/216-问题定义"
+                },
+                {
+                  "text": "解法思路",
+                  "link": "/notes/interview/qa/217-解法思路"
+                },
+                {
+                  "text": "伪代码（BFS）",
+                  "link": "/notes/interview/qa/218-伪代码BFS"
+                },
+                {
+                  "text": "最少剪切-粘贴操作使数组有序",
+                  "link": "/notes/interview/qa/219-最少剪切-粘贴操作使数组有序"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/": [
+    {
+      "text": "技术文章",
+      "items": [
+        {
+          "text": "全部文章",
+          "link": "/articles/"
+        },
+        {
+          "text": "强化学习基础",
+          "link": "/articles/enhanceLearing"
+        }
+      ]
+    }
+  ]
+}

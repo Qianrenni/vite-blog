@@ -4,9 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "dev": "vitepress dev docs",
+    "build": "node --max-old-space-size=8192 node_modules/vitepress/bin/vitepress.js build docs",
+    "preview": "vitepress preview docs",
+    "dev:legacy": "vite",
+    "build:legacy": "vue-tsc -b && vite build",
+    "preview:legacy": "vite preview"
   },
   "dependencies": {
     "install": "^0.13.0",
@@ -21,6 +24,7 @@
     "@vue/tsconfig": "^0.7.0",
     "typescript": "~5.8.3",
     "vite": "7.1.5",
+    "vitepress": "1.6.4",
     "vue-tsc": "^2.2.12"
   }
 }
