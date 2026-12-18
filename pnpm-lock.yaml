@@ -12,8 +12,8 @@ importers:
         specifier: ^0.13.0
         version: 0.13.0
       qyani-components:
-        specifier: ^1.6.6
-        version: 1.6.6
+        specifier: ^1.6.7
+        version: 1.6.7
       vue:
         specifier: ^3.5.17
         version: 3.5.18(typescript@5.8.3)
@@ -1022,8 +1022,8 @@ packages:
     engines: {node: '>=10.13.0'}
     hasBin: true
 
-  qyani-components@1.6.6:
-    resolution: {integrity: sha512-d6CL9Ld2Y1F/lwXAmixgLDy4YMSO/o1+sVz2aCQfqLMdxt0phgaWp7zDyFXy/Pz5AkKlvYrIS9KKauLJdEvvew==}
+  qyani-components@1.6.7:
+    resolution: {integrity: sha512-GEzz3tk5lK3F5OzzQ5M1x+3esDXzeKIS5vs3QHuJ59wo1QR1ARCVwrAXxPKtTZO5Sm2VjwMGkpMerkp/SQDdlQ==}
 
   regex-recursion@6.0.2:
     resolution: {integrity: sha512-0YCaSCq2VRIebiaUviZNs0cBz1kg5kVS2UKUfNIx8YVs1cN3AV7NTctO5FOKBA+UT2BPJIWZauYHPqJODG50cg==}
@@ -2117,7 +2117,7 @@ snapshots:
       pngjs: 5.0.0
       yargs: 15.4.1
 
-  qyani-components@1.6.6:
+  qyani-components@1.6.7:
     dependencies:
       '@qianrenni/core': 1.0.0
       qrcode: 1.5.4
